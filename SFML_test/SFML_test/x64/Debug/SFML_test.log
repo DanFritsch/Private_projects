@@ -1,11 +1,7 @@
 ﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(534,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (SFML_test.vcxproj).  This can lead to incorrect clean and rebuild behavior.
   Scanning sources for module dependencies...
   Graphics_module.ixx
-  Cell.ixx
-  Board.ixx
   Compiling...
-  Board.ixx
-  Cell.ixx
   Graphics_module.ixx
   Main.cpp
   SFML_test.vcxproj -> C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\x64\Debug\Sudoku.exe

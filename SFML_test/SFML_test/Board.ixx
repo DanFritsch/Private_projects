@@ -103,9 +103,9 @@ public:
 
 		std::function<bool(int, int)> backtrack = [&](int row, int col) -> bool 
 		{
-			if (row == N) return true; // Successfully filled the board
-			if (col == N) return backtrack(row + 1, 0); // Move to the next row
-			if (board[row][col] != 0) return backtrack(row, col + 1); // Skip pre-filled cells
+			if (row == N) return 1;
+			if (col == N) return backtrack(row + 1, 0);
+			if (board[row][col] != 0) return backtrack(row, col + 1); 
 
 			for (int num : numbers) 
 			{
@@ -115,10 +115,10 @@ public:
 					return 1;
 				}
 				else
-					board[row][col] = 0; // Backtrack
+					board[row][col] = 0; 
 			}
 
-			return 0; // No valid number found, trigger backtracking
+			return 0; 
 		};
 
 		backtrack(0, 0);
@@ -185,22 +185,22 @@ public:
 			int row = dist(gen);
 			int col = dist(gen);
 
-			// Skip if the cell is already empty
+			
 			if (board[row][col] == 0)
 				continue;
 
-			// Temporarily remove the cell value
+			
 			int temp = board[row][col];
 			board[row][col] = 0;
 
 			if (possible_solutions() == 1)
 			{
-				// Keep the cell empty if the solution is still unique
+				
 				cells_hidden++;
 			}
 			else
 			{
-				// Restore the cell value if the solution is no longer unique
+				
 				board[row][col] = temp;
 			}
 		}

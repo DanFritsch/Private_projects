@@ -20,9 +20,10 @@ private:
     sf::RenderWindow Window;
     sf::Color BackgroundColor, Gray, Blue, cell_color;
     sf::Font font;
+    sf::Vector2i mousePos;
 
 public:
-    // Constructor to initialize the window
+
     Graphics()
         : Window(sf::VideoMode({ 800, 600 }), "Sudoku"),
         BackgroundColor(sf::Color(252, 235, 165)),
@@ -116,7 +117,7 @@ public:
                     sf::Vector2u windowSize = Window.getSize();
                     float scaleX = static_cast<float>(windowSize.x) / 800.f;
                     float scaleY = static_cast<float>(windowSize.y) / 600.f;
-                    sf::Vector2i mousePos = sf::Mouse::getPosition(Window);
+                    mousePos = sf::Mouse::getPosition(Window);
 
                     float adjustedX = (mousePos.x / scaleX - gridOffsetX) / cellSize;
                     float adjustedY = (mousePos.y / scaleY - gridOffsetY) / cellSize;
@@ -124,7 +125,6 @@ public:
                     int cellX = static_cast<int>(adjustedX);
                     int cellY = static_cast<int>(adjustedY);
 
-                    // Only update selection if within board bounds
                     if (cellX >= 0 && cellX < 9 && cellY >= 0 && cellY < 9)
                     {
                         select_x = cellX;
@@ -186,7 +186,7 @@ public:
         }
     }
 
-    void visualise()
+    void frame()
     {
         
         const float cellSize = 50.f,
