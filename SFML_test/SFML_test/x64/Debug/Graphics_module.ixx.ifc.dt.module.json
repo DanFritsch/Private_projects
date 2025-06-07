@@ -1,0 +1,56 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Graphics_module.obj",
+            "outputs": [
+                "x64\\Debug\\Graphics_module.ixx.ifc.dt.module.json",
+                "x64\\Debug\\Graphics_module.ixx.ifc.dt.d.json",
+                "x64\\Debug\\Graphics_module.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Graphics_module",
+                    "source-path": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\graphics_module.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "Board"
+                },
+                {
+                    "logical-name": "SFML/Graphics.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
+                    "lookup-method": "include-angle",
+                    "unique-on-source-path": true
+                },
+                {
+                    "logical-name": "SFML/Graphics/Color.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics\\color.hpp",
+                    "lookup-method": "include-angle",
+                    "unique-on-source-path": true
+                },
+                {
+                    "logical-name": "SFML/Graphics/Font.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics\\font.hpp",
+                    "lookup-method": "include-angle",
+                    "unique-on-source-path": true
+                },
+                {
+                    "logical-name": "SFML/Window/Mouse.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\mouse.hpp",
+                    "lookup-method": "include-angle",
+                    "unique-on-source-path": true
+                },
+                {
+                    "logical-name": "SFML/Window/Keyboard.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\keyboard.hpp",
+                    "lookup-method": "include-angle",
+                    "unique-on-source-path": true
+                }
+            ]
+        }
+    ]
+}

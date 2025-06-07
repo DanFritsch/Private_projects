@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Cell.ixx.obj",
+            "outputs": [
+                "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\vc143.pdb",
+                "x64\\Debug\\",
+                "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\Cell.ixx.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Cell",
+                    "source-path": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\cell.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

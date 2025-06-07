@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\graphics.hpp_YZVYT5JN3OCDJV9H.obj",
+            "outputs": [
+                "C:\\Users\\Boss\\Documents\\Me\\School stuff\\PK\\Sem4\\Projekt\\SFML_test\\SFML_test\\x64\\Debug\\vc143.pdb",
+                "x64\\Debug\\graphics.hpp_YZVYT5JN3OCDJV9H.module.json",
+                "x64\\Debug\\graphics.hpp_YZVYT5JN3OCDJV9H.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

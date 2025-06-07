@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Cell.obj",
+            "outputs": [
+                "x64\\Debug\\Cell.ixx.ifc.dt.module.json",
+                "x64\\Debug\\Cell.ixx.ifc.dt.d.json",
+                "x64\\Debug\\Cell.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Cell",
+                    "source-path": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\cell.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\functional.obj",
+            "outputs": [
+                "x64\\Debug\\functional_192B9FF88F7A1E39.ifc.dt.module.json",
+                "x64\\Debug\\functional_192B9FF88F7A1E39.ifc.dt.d.json",
+                "x64\\Debug\\functional.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\include\\functional",
+                    "source-path": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\functional",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
