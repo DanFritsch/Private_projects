@@ -11,6 +11,10 @@ c:\users\boss\documents\sfml\sfml-3.0.0\include\sfml\graphics\color.hpp;C:\Users
 c:\users\boss\documents\sfml\sfml-3.0.0\include\sfml\graphics\font.hpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\font.hpp_VGJ1XCXKINNWYZKY.obj
 c:\users\boss\documents\sfml\sfml-3.0.0\include\sfml\window\mouse.hpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\mouse.hpp_EAL33Z61CC23ATNN.obj
 c:\users\boss\documents\sfml\sfml-3.0.0\include\sfml\window\keyboard.hpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\keyboard.hpp_3HR0A62EMOVRMIDL.obj
+c:\program files\microsoft visual studio\2022\community\vc\tools\msvc\14.43.34808\include\regex;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\regex_UBFVH9X6ZW8X8U2Y.obj
+c:\program files\microsoft visual studio\2022\community\vc\tools\msvc\14.43.34808\include\filesystem;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\filesystem_XELD0V0JZCBJZWL9.obj
+c:\program files\microsoft visual studio\2022\community\vc\tools\msvc\14.43.34808\include\string;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\string_FWH3GMMHL0TFLYQ5.obj
+c:\program files\microsoft visual studio\2022\community\vc\tools\msvc\14.43.34808\include\fstream;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\fstream_9GILM475COY5QT0D.obj
 C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Board.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Board.ixx.obj
 C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Cell.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Cell.ixx.obj
 C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Graphics_module.ixx.obj

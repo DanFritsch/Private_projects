@@ -22,6 +22,16 @@ public:
 		return board[x][y];
 	}
 
+	void initialize_from_arrays(const int(&new_board)[N][N], const int(&new_solution)[N][N], const bool(&new_editable)[N][N]) {
+		for (int i = 0; i < N; ++i) {
+			for (int j = 0; j < N; ++j) {
+				board[i][j] = new_board[i][j];
+				solution[i][j] = new_solution[i][j];
+				editable[i][j] = new_editable[i][j];
+			}
+		}
+	}
+
 	void insert(int x,int y, int num)
 	{
 		if (editable[x][y])
@@ -242,6 +252,21 @@ public:
 			thread.join();
 
 		return solutions.load();
+	}
+
+	const int(&get_board() const)[N][N]
+	{
+		return board;
+	}
+
+	const int(&get_solution() const)[N][N]
+	{
+		return solution;
+	}
+
+	const bool(&get_editable() const)[N][N]
+{
+		return editable;
 	}
 
 };

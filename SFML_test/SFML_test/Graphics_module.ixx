@@ -7,6 +7,7 @@ import <SFML/Graphics/Font.hpp>;
 import <SFML/Window/Mouse.hpp>;
 import <SFML/Window/Keyboard.hpp>;
 import Board;
+import Save_manager;
 
 export class Graphics
 {
@@ -30,6 +31,7 @@ private:
         menuOffsetX,
         menuOffsetY;
     Sudoku_board board;
+    Save_manager saver;
     sf::RenderWindow Window;
     sf::Color BackgroundColor, Gray, Blue, cell_color;
     sf::Font font;
@@ -167,6 +169,7 @@ public:
                         break;
                     case 1:
                         game_state = 4;
+                        break;
                     case 2:
                         Window.close();
                     default:
@@ -404,6 +407,81 @@ public:
         }
     }
 
+    void draw_save_files()
+    {
+        int i = 0;
+
+        sf::Text text(font, sf::String(L"Wybierz Plik"));
+        text.setCharacterSize(windowWidth / 30);
+        text.setFillColor(sf::Color::Black);
+        sf::FloatRect textRect = text.getLocalBounds();
+        text.setOrigin(text.getGlobalBounds().size / 2.f + text.getLocalBounds().position);
+        text.setPosition(sf::Vector2f(windowWidth / 2, windowHeight / 12));
+        Window.draw(text);
+
+        for (const auto& saveFile : saver.get_save_files())
+        {
+            float x = menuOffsetX;
+            float y = menuOffsetY + buttonHeight * 1.5 * i;
+            sf::RectangleShape button(sf::Vector2f(buttonWidth, buttonHeight));
+            button.setPosition(sf::Vector2f(x, y));
+            button.setFillColor(sf::Color::White);
+            button.setOutlineColor(sf::Color::Black);
+            if (i == button_float)
+                button.setOutlineThickness(5.f);
+            else
+                button.setOutlineThickness(2.f);
+            Window.draw(button);
+
+            sf::Text text(font, saveFile);
+            text.setCharacterSize(windowWidth / 40);
+            text.setFillColor(sf::Color::Black);
+            sf::FloatRect textRect = text.getLocalBounds();
+            text.setOrigin(text.getGlobalBounds().size / 2.f + text.getLocalBounds().position);
+            text.setPosition(button.getPosition() + button.getSize() / 2.f);
+            i++;
+            Window.draw(text);
+        }
+    }
+
+    void check_load_events()
+    {
+        sf::Vector2u windowSize = Window.getSize();
+        float scaleX = static_cast<float>(windowSize.x) / windowWidth;
+        float scaleY = static_cast<float>(windowSize.y) / windowHeight;
+        mousePos = sf::Mouse::getPosition(Window);
+
+        if (mousePos.x / scaleX >= menuOffsetX && mousePos.x / scaleX <= menuOffsetX + buttonWidth)
+        {
+            button_float = static_cast<int>((mousePos.y / scaleY - menuOffsetY - buttonHeight) / (buttonHeight * 1.5) + 1);
+        }
+
+        while (const std::optional event = Window.pollEvent())
+        {
+            if (event->is<sf::Event::Closed>())
+                Window.close();
+
+            if (const auto* keyPressed = event->getIf<sf::Event::KeyPressed>())
+            {
+                if (keyPressed->scancode == sf::Keyboard::Scancode::Escape)
+                {
+                    Window.close();
+                }
+
+            }
+
+            if (event->is<sf::Event::MouseButtonPressed>())
+            {
+                if (sf::Mouse::isButtonPressed(sf::Mouse::Button::Left))
+                {
+                    saver.load_from_json(board, button_float + 1);
+                }
+                game_state = 2;
+            }
+
+        }
+    }
+
     void frame()
     {
         Window.clear(BackgroundColor);
@@ -426,12 +504,19 @@ public:
             draw_side_menu();
             break;
         case 3:
-            Window.close();
+            
+            saver.load_save_files();
+            draw_save_files();
+            check_load_events();
+
+            break;
+        case 4:
+
+            saver.save_to_json(board);
+            game_state = 0;
+
             break;
         }
-        
-
-        
 
         Window.display();
     }
