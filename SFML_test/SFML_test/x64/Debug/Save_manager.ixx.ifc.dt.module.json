@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Save_manager.obj",
+            "outputs": [
+                "x64\\Debug\\Save_manager.ixx.ifc.dt.module.json",
+                "x64\\Debug\\Save_manager.ixx.ifc.dt.d.json",
+                "x64\\Debug\\Save_manager.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Save_manager",
+                    "source-path": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\save_manager.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

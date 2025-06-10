@@ -1,4 +1,4 @@
-
+﻿
 export module Graphics_module;
 
 import <SFML/Graphics.hpp>;
@@ -13,9 +13,22 @@ export class Graphics
 private:
     int select_x = 0;
     int select_y = 0;
+    int button_float = 0;
     int selected_num = 0;
+    int game_state;
+    int difficulty = 0;
     float narrow = 1.f,
         thick = 3.f;
+    float 
+        windowWidth = 1600.f,
+        windowHeight = 900.f,
+        cellSize,
+        gridOffsetX,
+        gridOffsetY,
+        buttonWidth,
+        buttonHeight,
+        menuOffsetX,
+        menuOffsetY;
     Sudoku_board board;
     sf::RenderWindow Window;
     sf::Color BackgroundColor, Gray, Blue, cell_color;
@@ -25,12 +38,21 @@ private:
 public:
 
     Graphics()
-        : Window(sf::VideoMode({ 800, 600 }), "Sudoku"),
+        : Window(sf::VideoMode({ static_cast<unsigned int>(windowWidth), static_cast<unsigned int>(windowHeight) }), "Sudoku"),
         BackgroundColor(sf::Color(252, 235, 165)),
         Gray(sf::Color(150, 150, 150)),
         Blue(sf::Color(131, 209, 255)),
-        font("arial.ttf")
-    {}
+        font("arial.ttf"),
+        game_state(0)
+    {
+        cellSize = windowHeight / 12;
+        gridOffsetX = windowWidth/8.0;
+        gridOffsetY = windowHeight/10.0;
+        buttonWidth = windowWidth/3.2;
+        buttonHeight = windowHeight / 10.0;
+        menuOffsetX = windowWidth/2 - buttonWidth/2;
+        menuOffsetY = windowHeight / 6;
+    }
 
     bool isWindowOpen() const
     {
@@ -40,11 +62,28 @@ public:
     void initialize_board()
     {
         board.fill_board();
-        board.hide_cells(1);
+        board.hide_cells(difficulty);
     }
 
-    void check_window_events(const float& cellSize, const float& gridOffsetX, const float& gridOffsetY)
+    void check_board_events(const float& cellSize, const float& gridOffsetX, const float& gridOffsetY)
     {
+        sf::Vector2u windowSize = Window.getSize();
+        float scaleX = static_cast<float>(windowSize.x) / windowWidth;
+        float scaleY = static_cast<float>(windowSize.y) / windowHeight;
+        mousePos = sf::Mouse::getPosition(Window);
+
+        float adjustedX = (mousePos.x / scaleX - gridOffsetX) / cellSize;
+        float adjustedY = (mousePos.y / scaleY - gridOffsetY) / cellSize;
+
+        int cellX = static_cast<int>(adjustedX);
+        int cellY = static_cast<int>(adjustedY);
+
+        if (mousePos.x / scaleX >= windowWidth - menuOffsetX && mousePos.x / scaleX <= windowWidth - menuOffsetX + buttonWidth)
+        {
+            button_float = static_cast<int>((mousePos.y / scaleY - menuOffsetY - buttonHeight / 2) / buttonHeight);
+        }
+        else button_float = 4;
+
         while (const std::optional event = Window.pollEvent())
         {
             if (event->is<sf::Event::Closed>())
@@ -114,21 +153,24 @@ public:
             {
                 if (sf::Mouse::isButtonPressed(sf::Mouse::Button::Left))
                 {
-                    sf::Vector2u windowSize = Window.getSize();
-                    float scaleX = static_cast<float>(windowSize.x) / 800.f;
-                    float scaleY = static_cast<float>(windowSize.y) / 600.f;
-                    mousePos = sf::Mouse::getPosition(Window);
-
-                    float adjustedX = (mousePos.x / scaleX - gridOffsetX) / cellSize;
-                    float adjustedY = (mousePos.y / scaleY - gridOffsetY) / cellSize;
-
-                    int cellX = static_cast<int>(adjustedX);
-                    int cellY = static_cast<int>(adjustedY);
 
                     if (cellX >= 0 && cellX < 9 && cellY >= 0 && cellY < 9)
                     {
                         select_x = cellX;
                         select_y = cellY;
+                    }
+
+                    switch (button_float)
+                    {
+                    case 0:
+                        game_state = 0;
+                        break;
+                    case 1:
+                        game_state = 4;
+                    case 2:
+                        Window.close();
+                    default:
+                        break;
                     }
                 }
             }
@@ -137,14 +179,153 @@ public:
         }
     }
 
+    void draw_menu()
+    {
+        const int buttonCount = 3;
+        const std::wstring buttonTexts[buttonCount] = { L"Nowa Gra", L"Wczytaj Grę", L"Wyjdź" };
+
+        for (int i = 0; i < buttonCount; ++i)
+        {
+            float x = menuOffsetX;
+            float y = menuOffsetY + buttonHeight * 1.5 * i;
+
+            sf::RectangleShape button(sf::Vector2f(buttonWidth, buttonHeight));
+            button.setPosition(sf::Vector2f(x,y));
+            button.setFillColor(sf::Color::White);
+            button.setOutlineColor(sf::Color::Black);
+            if (i == button_float)
+                button.setOutlineThickness(5.f);
+            else
+                button.setOutlineThickness(2.f);
+            Window.draw(button);
+
+            sf::Text text(font, sf::String(buttonTexts[i]));
+            text.setCharacterSize(windowWidth / 40);
+            text.setFillColor(sf::Color::Black);
+            sf::FloatRect textRect = text.getLocalBounds();
+            text.setOrigin(text.getGlobalBounds().size / 2.f + text.getLocalBounds().position);
+            text.setPosition(button.getPosition() + button.getSize() / 2.f);
+            Window.draw(text);
+        }
+    }
+
+    void check_menu_events()
+    {
+        sf::Vector2u windowSize = Window.getSize();
+        float scaleX = static_cast<float>(windowSize.x) / windowWidth;
+        float scaleY = static_cast<float>(windowSize.y) / windowHeight;
+        mousePos = sf::Mouse::getPosition(Window);
+
+        if (mousePos.x / scaleX >= menuOffsetX && mousePos.x / scaleX <= menuOffsetX + buttonWidth)
+        {
+            button_float = static_cast<int>((mousePos.y / scaleY - menuOffsetY - buttonHeight/2) / buttonHeight);
+        }
+
+        while (const std::optional event = Window.pollEvent())
+        {
+            if (event->is<sf::Event::Closed>())
+                Window.close();
+
+            if (const auto* keyPressed = event->getIf<sf::Event::KeyPressed>())
+            {
+                if (keyPressed->scancode == sf::Keyboard::Scancode::Escape)
+                {
+                    Window.close();
+                }
+
+            }
+
+            if (event->is<sf::Event::MouseButtonPressed>())
+            {
+                if (sf::Mouse::isButtonPressed(sf::Mouse::Button::Left))
+                {
+                   if (game_state == 0)
+                   {
+                       switch (button_float)
+                       {
+                       case 0:
+                           game_state = 1;
+                           break;
+                       case 1:
+                           game_state = 3;
+                           break;
+                       case 2:
+                           Window.close();
+                           break;
+                       }
+                   }
+                   else
+                   {
+                       difficulty = button_float;
+                       initialize_board();
+                       selected_num = 0;
+                       select_x = 0;
+                       select_y = 0;
+                       game_state = 2;
+                   }
+                }
+            }
+
+        }
+        
+    }
+
+    void difficulty_selection()
+    {
+        sf::Text text(font, sf::String(L"Wybierz poziom trudności"));
+        text.setCharacterSize(windowWidth/30);
+        text.setFillColor(sf::Color::Black);
+        sf::FloatRect textRect = text.getLocalBounds();
+        text.setOrigin(text.getGlobalBounds().size / 2.f + text.getLocalBounds().position);
+        text.setPosition(sf::Vector2f(windowWidth/2, windowHeight/12));
+        Window.draw(text);
+
+
+        const int buttonCount = 3;
+        const std::wstring buttonTexts[buttonCount] = { L"Łatwy", L"Średni", L"Trudny" };
+
+        for (int i = 0; i < buttonCount; ++i)
+        {
+            float x = menuOffsetX;
+            float y = menuOffsetY + buttonHeight * 1.5 * i;
+
+            sf::RectangleShape button(sf::Vector2f(buttonWidth, buttonHeight));
+            button.setPosition(sf::Vector2f(x, y));
+            button.setFillColor(sf::Color::White);
+            button.setOutlineColor(sf::Color::Black);
+            if (i == button_float)
+                button.setOutlineThickness(5.f);
+            else
+                button.setOutlineThickness(2.f);
+            Window.draw(button);
+
+            sf::Text text(font, sf::String(buttonTexts[i]));
+            text.setCharacterSize(windowWidth / 40);
+            text.setFillColor(sf::Color::Black);
+            sf::FloatRect textRect = text.getLocalBounds();
+            text.setOrigin(text.getGlobalBounds().size / 2.f + text.getLocalBounds().position);
+            text.setPosition(button.getPosition() + button.getSize() / 2.f);
+            Window.draw(text);
+        }
+    }
+
+
     void draw_grid(const float& cellSize, const float& gridOffsetX, const float& gridOffsetY)
     {
+
         for (int row = 0; row < 9; ++row)
         {
             for (int col = 0; col < 9; ++col)
             {
                 if (board.filled_correctly())
+                {
                     cell_color = (sf::Color::Green);
+                    sf::Text text(font, "Gratulacje!");
+                    text.setCharacterSize(windowWidth / 30);
+                    text.setFillColor(sf::Color::Black);
+                    text.setPosition(sf::Vector2f(windowWidth/2 - buttonWidth/2, windowHeight - buttonHeight));
+                    Window.draw(text);
+                }
                 else
                     cell_color = (sf::Color::White);
                 sf::RectangleShape cell({ cellSize, cellSize });
@@ -160,7 +341,7 @@ public:
                 if (board.get_value(row, col) != 0)
                 {
                     sf::Text text(font, std::to_string(board.get_value(row, col)));
-                    text.setCharacterSize(24);
+                    text.setCharacterSize(windowWidth / 40);
                     if (board.is_editable(row, col))
                         text.setFillColor(Gray);
                     else
@@ -170,6 +351,12 @@ public:
                     Window.draw(text);
                 }
             }
+            sf::RectangleShape selected({ cellSize, cellSize });
+            selected.setPosition(sf::Vector2f(gridOffsetX + select_x * cellSize, gridOffsetY + select_y * cellSize));
+            selected.setOutlineColor(sf::Color::Black);
+            selected.setFillColor(sf::Color::Transparent);
+            selected.setOutlineThickness(thick);
+            Window.draw(selected);
         }
 
         for (int row = 0; row < 3; ++row)
@@ -186,26 +373,65 @@ public:
         }
     }
 
+
+    void draw_side_menu()
+    {
+        const int buttonCount = 3;
+        const std::wstring buttonTexts[buttonCount] = { L"Powrót do Menu", L"Zapisz Grę", L"Wyjdź" };
+
+        for (int i = 0; i < buttonCount; ++i)
+        {
+            float x = windowWidth - menuOffsetX;
+            float y = menuOffsetY + buttonHeight * 1.5 * i;
+
+            sf::RectangleShape button(sf::Vector2f(buttonWidth, buttonHeight));
+            button.setPosition(sf::Vector2f(x, y));
+            button.setFillColor(sf::Color::White);
+            button.setOutlineColor(sf::Color::Black);
+            if (i == button_float)
+                button.setOutlineThickness(5.f);
+            else
+                button.setOutlineThickness(2.f);
+            Window.draw(button);
+
+            sf::Text text(font, sf::String(buttonTexts[i]));
+            text.setCharacterSize(windowWidth / 40);
+            text.setFillColor(sf::Color::Black);
+            sf::FloatRect textRect = text.getLocalBounds();
+            text.setOrigin(text.getGlobalBounds().size / 2.f + text.getLocalBounds().position);
+            text.setPosition(button.getPosition() + button.getSize() / 2.f);
+            Window.draw(text);
+        }
+    }
+
     void frame()
     {
-        
-        const float cellSize = 50.f,
-        gridOffsetX = 100.f,
-        gridOffsetY = 50.f;
-     
-        check_window_events(cellSize, gridOffsetX, gridOffsetY);
-
         Window.clear(BackgroundColor);
 
-        // Draw the grid
-        draw_grid(cellSize, gridOffsetX, gridOffsetY);
+        switch (game_state)
+        {
+        case 0:
+            check_menu_events();
+            draw_menu();
+            break;
+        case 1:
+            check_menu_events();
+            difficulty_selection();
+            break;
+        case 2:
 
-        sf::RectangleShape selected({ cellSize, cellSize });
-        selected.setPosition(sf::Vector2f(gridOffsetX + select_x * cellSize, gridOffsetY + select_y * cellSize));
-        selected.setOutlineColor(sf::Color::Black);
-        selected.setFillColor(sf::Color::Transparent);
-        selected.setOutlineThickness(thick);
-        Window.draw(selected);
+            check_board_events(cellSize, gridOffsetX, gridOffsetY);
+
+            draw_grid(cellSize, gridOffsetX, gridOffsetY);
+            draw_side_menu();
+            break;
+        case 3:
+            Window.close();
+            break;
+        }
+        
+
+        
 
         Window.display();
     }

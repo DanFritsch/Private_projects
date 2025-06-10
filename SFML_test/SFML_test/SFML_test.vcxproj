@@ -140,6 +140,7 @@
     <ClCompile Include="Cell.ixx" />
     <ClCompile Include="Graphics_module.ixx" />
     <ClCompile Include="Main.cpp" />
+    <ClCompile Include="Save_manager.ixx" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

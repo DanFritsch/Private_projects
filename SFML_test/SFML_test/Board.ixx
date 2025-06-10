@@ -28,56 +28,6 @@ public:
 			board[x][y] = num;
 	}
 
-	void insert_console()
-	{
-		int row, col, num;
-		std::cin >> row >> col >> num;
-		board[row - 1][col - 1] = num;
-	}
-
-	void check_cells()
-	{
-		int invalid_cells = 0;
-		std::mutex mtx;
-
-		auto validate_row = [&](int start, int end) {
-			int local_invalid_cells = 0;
-			for (int i = start; i < end; i++)
-			{
-				for (int j = 0; j < N; j++)
-				{
-					if (not is_valid(i, j))
-					{
-						std::lock_guard<std::mutex> lock(mtx);
-						std::cout << "Invalid move at cell (" << i + 1 << ", " << j + 1 << ")" << std::endl;
-						local_invalid_cells++;
-					}
-				}
-			}
-			std::lock_guard<std::mutex> lock(mtx);
-			invalid_cells += local_invalid_cells;
-			};
-
-		int num_threads = std::thread::hardware_concurrency();
-		int rows_per_thread = N / num_threads;
-		std::vector<std::thread> threads;
-
-		for (int t = 0; t < num_threads; t++)
-		{
-			int start = t * rows_per_thread;
-			int end = (t == num_threads - 1) ? N : start + rows_per_thread;
-			threads.emplace_back(validate_row, start, end);
-		}
-
-		for (auto& thread : threads)
-			thread.join();
-
-		if (invalid_cells == 0)
-			std::cout << "All cells are valid" << std::endl;
-		else
-			std::cout << invalid_cells << " invalid cells found" << std::endl;
-	}
-
 	void clear_board()
 	{
 		for (int i = 0; i < N; i++)
@@ -122,29 +72,6 @@ public:
 		};
 
 		backtrack(0, 0);
-	}
-
-	void fill_board_custom()
-	{
-		int temp_board[N][N] = {
-		{0, 1, 0, 0, 7, 0, 0, 0, 0},
-		{6, 2, 0, 1, 9, 5, 0, 0, 0},
-		{0, 9, 8, 0, 0, 0, 0, 6, 0},
-		{8, 5, 0, 0, 6, 0, 0, 0, 3},
-		{4, 0, 0, 8, 0, 3, 0, 0, 1},
-		{7, 3, 0, 0, 2, 0, 0, 0, 6},
-		{0, 6, 0, 0, 0, 0, 2, 8, 0},
-		{0, 8, 0, 4, 1, 9, 0, 0, 5},
-		{0, 7, 0, 0, 8, 0, 0, 0, 9}
-		};
-
-		for (int i = 0; i < N; i++)
-		{
-			for (int j = 0; j < N; j++)
-			{
-				board[i][j] = temp_board[i][j];
-			}
-		}
 	}
 
 	void hide_cells(int difficulty_level)
