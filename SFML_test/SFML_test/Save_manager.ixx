@@ -5,6 +5,8 @@ import <filesystem>;
 import <vector>;
 import <string>;
 import <fstream>;
+import <ranges>;
+import <algorithm>;
 
 namespace fs = std::filesystem;
 
@@ -40,6 +42,8 @@ public:
                 }
             }
         }
+
+
     }
 
     void save_to_json(const Sudoku_board& board_obj) {
@@ -47,24 +51,26 @@ public:
         if (!fs::exists(save_dir))
             fs::create_directory(save_dir);
 
-        // Get arrays from the board object
         const int(&board)[N][N] = board_obj.get_board();
         const int(&solution)[N][N] = board_obj.get_solution();
         const bool(&editable)[N][N] = board_obj.get_editable();
 
-        // Find next available save file name
         int save_index = 1;
         std::string filename;
-        do {
+        do 
+        {
             filename = "Save" + std::to_string(save_index) + ".json";
             save_index++;
-        } while (fs::exists(save_dir / filename));
+        } 
+        while (fs::exists(save_dir / filename));
 
         std::ofstream ofs(save_dir / filename);
         if (!ofs.is_open()) return;
 
         ofs << "{\n";
+
         ofs << "  \"board\": [\n";
+
         for (int i = 0; i < N; ++i) {
             ofs << "    [";
             for (int j = 0; j < N; ++j) {
@@ -78,6 +84,7 @@ public:
         ofs << "  ],\n";
 
         ofs << "  \"solution\": [\n";
+
         for (int i = 0; i < N; ++i) {
             ofs << "    [";
             for (int j = 0; j < N; ++j) {
@@ -88,9 +95,11 @@ public:
             if (i < N - 1) ofs << ",";
             ofs << "\n";
         }
+
         ofs << "  ],\n";
 
         ofs << "  \"editable\": [\n";
+
         for (int i = 0; i < N; ++i) {
             ofs << "    [";
             for (int j = 0; j < N; ++j) {
@@ -102,6 +111,7 @@ public:
             ofs << "\n";
         }
         ofs << "  ]\n";
+
         ofs << "}\n";
 
         ofs.close();

@@ -29,7 +29,8 @@ private:
         buttonWidth,
         buttonHeight,
         menuOffsetX,
-        menuOffsetY;
+        menuOffsetY,
+        amount_scrolled;
     Sudoku_board board;
     Save_manager saver;
     sf::RenderWindow Window;
@@ -82,7 +83,7 @@ public:
 
         if (mousePos.x / scaleX >= windowWidth - menuOffsetX && mousePos.x / scaleX <= windowWidth - menuOffsetX + buttonWidth)
         {
-            button_float = static_cast<int>((mousePos.y / scaleY - menuOffsetY - buttonHeight / 2) / buttonHeight);
+            button_float = static_cast<int>((mousePos.y / scaleY - menuOffsetY) / (buttonHeight * 1.5));
         }
         else button_float = 4;
 
@@ -416,13 +417,13 @@ public:
         text.setFillColor(sf::Color::Black);
         sf::FloatRect textRect = text.getLocalBounds();
         text.setOrigin(text.getGlobalBounds().size / 2.f + text.getLocalBounds().position);
-        text.setPosition(sf::Vector2f(windowWidth / 2, windowHeight / 12));
+        text.setPosition(sf::Vector2f(windowWidth / 5, windowHeight / 2));
         Window.draw(text);
 
         for (const auto& saveFile : saver.get_save_files())
         {
             float x = menuOffsetX;
-            float y = menuOffsetY + buttonHeight * 1.5 * i;
+            float y = menuOffsetY + buttonHeight * 1.5 * i + amount_scrolled;
             sf::RectangleShape button(sf::Vector2f(buttonWidth, buttonHeight));
             button.setPosition(sf::Vector2f(x, y));
             button.setFillColor(sf::Color::White);
@@ -442,6 +443,17 @@ public:
             i++;
             Window.draw(text);
         }
+
+        if (i == 0)
+        {
+            sf::Text text(font, sf::String(L"Nie znaleziono plików"));
+            text.setCharacterSize(windowWidth / 30);
+            text.setFillColor(sf::Color::Black);
+            sf::FloatRect textRect = text.getLocalBounds();
+            text.setOrigin(text.getGlobalBounds().size / 2.f + text.getLocalBounds().position);
+            text.setPosition(sf::Vector2f(windowWidth / 2, windowHeight / 2));
+            Window.draw(text);
+        }
     }
 
     void check_load_events()
@@ -453,7 +465,7 @@ public:
 
         if (mousePos.x / scaleX >= menuOffsetX && mousePos.x / scaleX <= menuOffsetX + buttonWidth)
         {
-            button_float = static_cast<int>((mousePos.y / scaleY - menuOffsetY - buttonHeight) / (buttonHeight * 1.5) + 1);
+            button_float = static_cast<int>((mousePos.y / scaleY - menuOffsetY - amount_scrolled) / (buttonHeight * 1.5));
         }
 
         while (const std::optional event = Window.pollEvent())
@@ -472,11 +484,24 @@ public:
 
             if (event->is<sf::Event::MouseButtonPressed>())
             {
-                if (sf::Mouse::isButtonPressed(sf::Mouse::Button::Left))
-                {
-                    saver.load_from_json(board, button_float + 1);
-                }
-                game_state = 2;
+                
+                    if (sf::Mouse::isButtonPressed(sf::Mouse::Button::Left))
+                    {
+                        if (saver.get_save_files().size())
+                        {
+                            saver.load_from_json(board, button_float + 1);
+                            game_state = 2;
+                        }
+                        else
+                            game_state = 0;
+                    }
+            }
+
+            if (const auto* wheelEvent = event->getIf<sf::Event::MouseWheelScrolled>())
+            {
+                amount_scrolled += wheelEvent->delta * 10;
+                if (amount_scrolled >= 0)
+                    amount_scrolled = 0;
             }
 
         }
