@@ -46,14 +46,6 @@
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\sstream",
                 "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\sstream_VYR2YW4NFEVNKM3H.ifc"
-            },
-            {
-                "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\chrono",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\chrono_MNH1GUQ93T930YXO.ifc"
-            },
-            {
-                "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\iomanip",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\iomanip_2PF3DWKHCCD2TZY0.ifc"
             }
         ]
     }

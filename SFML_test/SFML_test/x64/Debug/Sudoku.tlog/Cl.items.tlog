@@ -18,10 +18,16 @@ c:\program files\microsoft visual studio\2022\community\vc\tools\msvc\14.43.3480
 c:\program files\microsoft visual studio\2022\community\vc\tools\msvc\14.43.34808\include\regex;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\regex_UBFVH9X6ZW8X8U2Y.obj
 c:\program files\microsoft visual studio\2022\community\vc\tools\msvc\14.43.34808\include\vector;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\vector_11MMQ55SQ2ZS5YTH.obj
 c:\program files\microsoft visual studio\2022\community\vc\tools\msvc\14.43.34808\include\ranges;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\ranges_B5T0AC2ND7C0M3WI.obj
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Board.cpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Board.obj
 C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Board.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Board.ixx.obj
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Board_generator.cpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Board_generator.obj
 C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Board_generator.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Board_generator.ixx.obj
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Cell.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Cell.ixx.obj
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Board_validator.cpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Board_validator.obj
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Board_validator.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Board_validator.ixx.obj
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Graphics_module.obj
 C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Graphics_module.ixx.obj
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Logger.cpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Logger.obj
 C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Logger.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Logger.ixx.obj
 C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Main.cpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Main.obj
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Save_manager.cpp;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Save_manager.obj
 C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Save_manager.ixx;C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\x64\Debug\Save_manager.ixx.obj

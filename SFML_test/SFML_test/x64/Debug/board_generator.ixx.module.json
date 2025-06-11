@@ -21,6 +21,9 @@
                     "logical-name": "Logger"
                 },
                 {
+                    "logical-name": "Board_validator"
+                },
+                {
                     "logical-name": "algorithm",
                     "source-path": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\algorithm",
                     "lookup-method": "include-angle",
