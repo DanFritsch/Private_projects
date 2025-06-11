@@ -1,24 +1,27 @@
 ﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(534,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (SFML_test.vcxproj).  This can lead to incorrect clean and rebuild behavior.
   Scanning sources for module dependencies...
-  Graphics_module.ixx
+  Board_generator.ixx
   Compiling...
+  Board_generator.ixx
+  Board.ixx
+  Save_manager.ixx
   Graphics_module.ixx
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(52,34): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(53,35): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(54,34): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(55,37): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(194,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(207,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(280,42): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(294,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(307,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(328,55): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(348,55): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(389,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(402,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(416,43): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(426,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(438,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
-C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(450,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(55,34): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(56,35): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(57,34): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(58,37): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(191,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(204,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(277,42): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(291,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(304,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(325,55): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(345,55): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(386,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(399,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(413,43): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(423,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(435,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.ixx(447,47): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
   Main.cpp
   SFML_test.vcxproj -> C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\x64\Debug\Sudoku.exe

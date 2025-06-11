@@ -24,6 +24,9 @@
                     "logical-name": "Save_manager"
                 },
                 {
+                    "logical-name": "Logger"
+                },
+                {
                     "logical-name": "SFML/Graphics.hpp",
                     "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
                     "lookup-method": "include-angle",

@@ -1,5 +1,6 @@
 export module Save_manager;
 import Board;
+import Logger;
 import <regex>;
 import <filesystem>;
 import <vector>;
@@ -15,7 +16,13 @@ export class Save_manager
 private:
     static const int N = 9;
     std::vector<std::string> save_files;
+    Logger log;
 public:
+
+    Save_manager()
+    {
+        log.log("Save manager created");
+    }
 
     const std::vector<std::string>& get_save_files() const 
     {
@@ -46,7 +53,8 @@ public:
 
     }
 
-    void save_to_json(const Sudoku_board& board_obj) {
+    void save_to_json(const Sudoku_board& board_obj) 
+    {
         const fs::path save_dir = "SaveFiles";
         if (!fs::exists(save_dir))
             fs::create_directory(save_dir);
@@ -115,6 +123,7 @@ public:
         ofs << "}\n";
 
         ofs.close();
+        log.log("Saved game to Save" + std::to_string(save_index));
     }
 
     void load_from_json(Sudoku_board& board_obj, int save_slot)
@@ -187,6 +196,8 @@ public:
         ifs.close();
 
         board_obj.initialize_from_arrays(board,solution,editable);
+
+        log.log("Game loaded from file " + std::to_string(save_slot));
     }
 
 

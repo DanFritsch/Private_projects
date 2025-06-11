@@ -1,0 +1,67 @@
+[2025-06-11 20:40:45] Created Sudoku Board
+[2025-06-11 20:40:45] Save manager created
+[2025-06-11 20:40:46] Graphics handler created. Window opened
+[2025-06-11 20:40:47] Window closed
+[2025-06-11 20:55:56] Created Sudoku Board
+[2025-06-11 20:55:56] Save manager created
+[2025-06-11 20:55:57] Graphics handler created. Window opened
+[2025-06-11 20:55:58] Window closed
+[2025-06-11 20:57:30] Created Sudoku Board
+[2025-06-11 20:57:30] Save manager created
+[2025-06-11 20:57:30] Graphics handler created. Window opened
+[2025-06-11 20:57:32] Window closed
+[2025-06-11 21:00:23] Created Sudoku Board
+[2025-06-11 21:00:23] Save manager created
+[2025-06-11 21:00:24] Graphics handler created. Window opened
+[2025-06-11 21:00:25] Created Board_generator
+[2025-06-11 21:00:25] Board filled
+[2025-06-11 21:00:25] Puzzle generated
+[2025-06-11 21:00:25] Board initialised
+[2025-06-11 21:00:29] Window closed
+[2025-06-11 21:01:34] Created Sudoku Board
+[2025-06-11 21:01:34] Save manager created
+[2025-06-11 21:01:35] Graphics handler created. Window opened
+[2025-06-11 21:01:36] Created Board_generator
+[2025-06-11 21:01:36] Board filled
+[2025-06-11 21:01:36] Puzzle generated
+[2025-06-11 21:01:36] Board initialised
+[2025-06-11 21:01:38] Saved game to Save10
+[2025-06-11 21:01:42] Board initialised
+[2025-06-11 21:01:42] Game loaded from file 9
+[2025-06-11 21:01:43] Window closed
+[2025-06-11 21:03:53] Created Sudoku Board
+[2025-06-11 21:03:53] Save manager created
+[2025-06-11 21:03:54] Graphics handler created. Window opened
+[2025-06-11 21:03:55] Created Board_generator
+[2025-06-11 21:03:55] Board filled
+[2025-06-11 21:03:55] Puzzle generated
+[2025-06-11 21:03:55] Board initialised
+[2025-06-11 21:03:57] Window closed
+[2025-06-11 21:04:26] Created Sudoku Board
+[2025-06-11 21:04:26] Save manager created
+[2025-06-11 21:04:27] Graphics handler created. Window opened
+[2025-06-11 21:04:28] Window closed
+[2025-06-11 21:04:52] Created Sudoku Board
+[2025-06-11 21:04:52] Save manager created
+[2025-06-11 21:04:53] Graphics handler created. Window opened
+[2025-06-11 21:04:54] Window closed
+[2025-06-11 21:05:07] Created Sudoku Board
+[2025-06-11 21:05:07] Save manager created
+[2025-06-11 21:05:07] Graphics handler created. Window opened
+[2025-06-11 21:05:08] Window closed
+[2025-06-11 21:05:20] Created Sudoku Board
+[2025-06-11 21:05:20] Save manager created
+[2025-06-11 21:05:21] Graphics handler created. Window opened
+[2025-06-11 21:05:22] Created Board_generator
+[2025-06-11 21:05:22] Board filled
+[2025-06-11 21:05:23] Puzzle generated
+[2025-06-11 21:05:23] Board initialised
+[2025-06-11 21:05:25] Window closed
+[2025-06-11 21:11:33] Created Sudoku Board
+[2025-06-11 21:11:33] Save manager created
+[2025-06-11 21:11:33] Graphics handler created. Window opened
+[2025-06-11 21:11:38] Created Board_generator
+[2025-06-11 21:11:38] Board filled
+[2025-06-11 21:11:38] Puzzle generated
+[2025-06-11 21:11:38] Board initialised
+[2025-06-11 21:11:39] Window closed

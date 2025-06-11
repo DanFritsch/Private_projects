@@ -8,6 +8,7 @@ import <SFML/Window/Mouse.hpp>;
 import <SFML/Window/Keyboard.hpp>;
 import Board;
 import Save_manager;
+import Logger;
 
 export class Graphics
 {
@@ -33,6 +34,7 @@ private:
         amount_scrolled;
     Sudoku_board board;
     Save_manager saver;
+    Logger log;
     sf::RenderWindow Window;
     sf::Color BackgroundColor, Gray, Blue, cell_color;
     sf::Font font;
@@ -48,6 +50,7 @@ public:
         font("arial.ttf"),
         game_state(0)
     {
+        log.log("Graphics handler created. Window opened");
         cellSize = windowHeight / 12;
         gridOffsetX = windowWidth/8.0;
         gridOffsetY = windowHeight/10.0;
@@ -60,12 +63,6 @@ public:
     bool isWindowOpen() const
     {
         return Window.isOpen();
-    }
-
-    void initialize_board()
-    {
-        board.fill_board();
-        board.hide_cells(difficulty);
     }
 
     void check_board_events(const float& cellSize, const float& gridOffsetX, const float& gridOffsetY)
@@ -222,7 +219,7 @@ public:
 
         if (mousePos.x / scaleX >= menuOffsetX && mousePos.x / scaleX <= menuOffsetX + buttonWidth)
         {
-            button_float = static_cast<int>((mousePos.y / scaleY - menuOffsetY - buttonHeight/2) / buttonHeight);
+            button_float = static_cast<int>((mousePos.y / scaleY - menuOffsetY) / (buttonHeight * 1.5));
         }
 
         while (const std::optional event = Window.pollEvent())
@@ -261,7 +258,7 @@ public:
                    else
                    {
                        difficulty = button_float;
-                       initialize_board();
+                       board.generate_puzzle(difficulty);
                        selected_num = 0;
                        select_x = 0;
                        select_y = 0;
