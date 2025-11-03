@@ -16,7 +16,7 @@ namespace Nakładanie_się_warstw
             string source = Path.Combine(projectDir, "Eddie_lowres.bmp");
             var editor = new ImageEditor(source);
             editor.SetPixelRed(45, 33);
-            editor.SetPixelRednoAsm(45, 33);
+            //for (int i = 0; i < 45; i++) { editor.SetPixelRednoAsm(i, 33); }
             editor.Save(Path.Combine(projectDir, "Wyjscie.bmp"));
         }
     }

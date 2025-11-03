@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\keyboard.hpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\export.hpp",
+            "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\config.hpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

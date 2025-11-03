@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\Font.obj",
+            "outputs": [
+                "x64\\Release\\Font.hpp_50E71A65668C395D.ifc.dt.module.json",
+                "x64\\Release\\Font.hpp_50E71A65668C395D.ifc.dt.d.json",
+                "x64\\Release\\Font.hpp.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\Boss\\Documents\\SFML\\SFML-3.0.0\\include\\SFML\\Graphics\\Font.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics\\font.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

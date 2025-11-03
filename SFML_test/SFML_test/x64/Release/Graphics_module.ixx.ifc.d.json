@@ -1,0 +1,56 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\graphics_module.ixx",
+        "ProvidedModule": "Graphics_module",
+        "Includes": [],
+        "ImportedModules": [
+            {
+                "Name": "Board",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\Board.ixx.ifc"
+            },
+            {
+                "Name": "Save_manager",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\Save_manager.ixx.ifc"
+            },
+            {
+                "Name": "Logger",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\Logger.ixx.ifc"
+            }
+        ],
+        "ImportedHeaderUnits": [
+            {
+                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\graphics.hpp_YZVYT5JN3OCDJV9H.ifc"
+            },
+            {
+                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics\\color.hpp",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\color.hpp_0V48SPSCYU8I81OF.ifc"
+            },
+            {
+                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics\\font.hpp",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\font.hpp_VGJ1XCXKINNWYZKY.ifc"
+            },
+            {
+                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\mouse.hpp",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\mouse.hpp_EAL33Z61CC23ATNN.ifc"
+            },
+            {
+                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\keyboard.hpp",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\keyboard.hpp_3HR0A62EMOVRMIDL.ifc"
+            },
+            {
+                "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\sstream",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\sstream_VYR2YW4NFEVNKM3H.ifc"
+            },
+            {
+                "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\vector",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\vector_11MMQ55SQ2ZS5YTH.ifc"
+            },
+            {
+                "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\algorithm",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\algorithm_SP1RHJ5439M4LXYO.ifc"
+            }
+        ]
+    }
+}

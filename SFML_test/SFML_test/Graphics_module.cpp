@@ -11,7 +11,7 @@ import Logger;
 
 Graphics::Graphics()
     : Window(sf::VideoMode({ static_cast<unsigned int>(windowWidth), static_cast<unsigned int>(windowHeight) }), "Sudoku"),
-    BackgroundColor(sf::Color(252, 235, 165)),
+    BackgroundColor(sf::Color(255, 200, 200)),
     Gray(sf::Color(150, 150, 150)),
     Blue(sf::Color(131, 209, 255)),
     font("arial.ttf"),
@@ -110,6 +110,26 @@ void Graphics::check_board_events(const float& cellSize, const float& gridOffset
             {
 
                 board.insert(select_y, select_x, 9);
+            }
+            else if (keyPressed->scancode == sf::Keyboard::Scancode::Up)
+            {
+                if(select_y > 0)
+                    select_y--;
+            }
+            else if (keyPressed->scancode == sf::Keyboard::Scancode::Down)
+            {
+                if (select_y < N)
+                    select_y++;
+            }
+            else if (keyPressed->scancode == sf::Keyboard::Scancode::Right)
+            {
+                if (select_x < N)
+                    select_x++;
+            }
+            else if (keyPressed->scancode == sf::Keyboard::Scancode::Left)
+            {
+                if (select_x > 0)
+                    select_x--;
             }
 
         }

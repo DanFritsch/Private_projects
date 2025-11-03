@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\Mouse.obj",
+            "outputs": [
+                "x64\\Release\\Mouse.hpp_99F1407DB27F910E.ifc.dt.module.json",
+                "x64\\Release\\Mouse.hpp_99F1407DB27F910E.ifc.dt.d.json",
+                "x64\\Release\\Mouse.hpp.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\Boss\\Documents\\SFML\\SFML-3.0.0\\include\\SFML\\Window\\Mouse.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\mouse.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

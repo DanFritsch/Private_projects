@@ -18,6 +18,7 @@ private:
     int selected_num = 0;
     int game_state;
     int difficulty = 0;
+    int N = 9;
     float narrow = 1.f, thick = 3.f;
     float windowWidth = 1600.f, windowHeight = 900.f, cellSize, gridOffsetX, gridOffsetY, buttonWidth, buttonHeight, menuOffsetX, menuOffsetY, amount_scrolled;
     Sudoku_board board;

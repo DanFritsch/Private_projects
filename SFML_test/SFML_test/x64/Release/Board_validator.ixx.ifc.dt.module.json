@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\Board_validator.obj",
+            "outputs": [
+                "x64\\Release\\Board_validator.ixx.ifc.dt.module.json",
+                "x64\\Release\\Board_validator.ixx.ifc.dt.d.json",
+                "x64\\Release\\Board_validator.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Board_validator",
+                    "source-path": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\board_validator.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "Logger"
+                }
+            ]
+        }
+    ]
+}
