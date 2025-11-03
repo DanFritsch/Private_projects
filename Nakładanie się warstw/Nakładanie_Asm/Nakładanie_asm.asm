@@ -1,5 +1,5 @@
 .code
-MyProc1 proc
+SetPixelAsm proc
     ; Compute offset = y * stride + x * 4
     imul    r9d, edx        ; r9d = y * stride
     lea     eax, [r8d*4]    ; eax = x * 4
@@ -12,7 +12,7 @@ MyProc1 proc
     mov byte ptr [RCX+2], 255 ; R
     mov byte ptr [RCX+3], 255 ; A
     ret
-MyProc1 endp
+SetPixelAsm endp
 
 end
 
