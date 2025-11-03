@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Keyboard.obj",
+            "outputs": [
+                "x64\\Debug\\Keyboard.hpp_D70C68B36CF4411A.ifc.dt.module.json",
+                "x64\\Debug\\Keyboard.hpp_D70C68B36CF4411A.ifc.dt.d.json",
+                "x64\\Debug\\Keyboard.hpp.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\dfrit\\source\\SFML-3.0.0-windows-vc17-64-bit\\SFML-3.0.0\\include\\SFML\\Window\\Keyboard.hpp",
+                    "source-path": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\window\\keyboard.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

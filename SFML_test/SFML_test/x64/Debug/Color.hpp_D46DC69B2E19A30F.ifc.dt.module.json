@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Color.obj",
+            "outputs": [
+                "x64\\Debug\\Color.hpp_D46DC69B2E19A30F.ifc.dt.module.json",
+                "x64\\Debug\\Color.hpp_D46DC69B2E19A30F.ifc.dt.d.json",
+                "x64\\Debug\\Color.hpp.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\dfrit\\source\\SFML-3.0.0-windows-vc17-64-bit\\SFML-3.0.0\\include\\SFML\\Graphics\\Color.hpp",
+                    "source-path": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\graphics\\color.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

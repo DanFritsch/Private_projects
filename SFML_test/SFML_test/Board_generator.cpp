@@ -126,7 +126,6 @@ void Board_generator::hide_cells(int difficulty_level)
 int Board_generator::possible_solutions()
 {
     std::atomic<int> solutions = 0;
-    std::mutex mtx;
 
     std::function<void(int, int)> solve = [&](int row, int col)
         {

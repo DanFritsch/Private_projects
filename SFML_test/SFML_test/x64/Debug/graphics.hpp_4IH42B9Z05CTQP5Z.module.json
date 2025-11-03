@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\graphics.hpp_4IH42B9Z05CTQP5Z.obj",
+            "outputs": [
+                "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\vc143.pdb",
+                "x64\\Debug\\graphics.hpp_4IH42B9Z05CTQP5Z.module.json",
+                "x64\\Debug\\graphics.hpp_4IH42B9Z05CTQP5Z.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
+                    "source-path": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

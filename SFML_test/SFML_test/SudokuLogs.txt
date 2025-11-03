@@ -167,3 +167,91 @@
 [2025-06-11 22:07:46] Save manager created
 [2025-06-11 22:07:46] Graphics handler created. Window opened
 [2025-06-11 22:07:53] Window closed
+[2025-06-11 22:45:12] Created Sudoku Board
+[2025-06-11 22:45:12] Save manager created
+[2025-06-11 22:45:12] Graphics handler created. Window opened
+[2025-06-11 22:45:20] Created board validator
+[2025-06-11 22:45:20] Created Board_generator
+[2025-06-11 22:45:20] Board filled
+[2025-06-11 22:45:21] Puzzle generated
+[2025-06-11 22:45:21] Board initialised
+[2025-06-11 22:46:00] Board initialised
+[2025-06-11 22:46:00] Game loaded from file 9
+[2025-06-11 22:46:05] Window closed
+[2025-06-11 22:46:09] Created Sudoku Board
+[2025-06-11 22:46:09] Save manager created
+[2025-06-11 22:46:10] Graphics handler created. Window opened
+[2025-06-11 22:46:15] Board initialised
+[2025-06-11 22:46:15] Game loaded from file 9
+[2025-06-11 22:46:22] Window closed
+[2025-06-11 22:48:01] Created Sudoku Board
+[2025-06-11 22:48:01] Save manager created
+[2025-06-11 22:48:02] Graphics handler created. Window opened
+[2025-06-11 22:48:09] Board initialised
+[2025-06-11 22:48:09] Game loaded from file 3
+[2025-06-11 22:48:19] Window closed
+[2025-06-12 11:44:54] Created Sudoku Board
+[2025-06-12 11:44:54] Save manager created
+[2025-06-12 11:44:54] Graphics handler created. Window opened
+[2025-06-12 11:45:00] Board initialised
+[2025-06-12 11:45:00] Game loaded from file 3
+[2025-06-12 11:45:19] Created board validator
+[2025-06-12 11:45:19] Created Board_generator
+[2025-06-12 11:45:19] Board filled
+[2025-06-12 11:45:20] Puzzle generated
+[2025-06-12 11:45:20] Board initialised
+[2025-06-12 11:45:23] Board initialised
+[2025-06-12 11:45:23] Game loaded from file 3
+[2025-06-12 11:49:11] Saved game to Save5
+[2025-06-12 11:49:15] Window closed
+[2025-06-12 11:49:19] Created Sudoku Board
+[2025-06-12 11:49:19] Save manager created
+[2025-06-12 11:49:20] Graphics handler created. Window opened
+[2025-06-12 11:49:22] Board initialised
+[2025-06-12 11:49:22] Game loaded from file 4
+[2025-06-12 11:49:32] Window closed
+[2025-06-12 11:55:19] Created Sudoku Board
+[2025-06-12 11:55:19] Save manager created
+[2025-06-12 11:55:20] Graphics handler created. Window opened
+[2025-06-12 11:55:22] Created board validator
+[2025-06-12 11:55:22] Created Board_generator
+[2025-06-12 11:55:22] Board filled
+[2025-06-12 11:55:22] Puzzle generated
+[2025-06-12 11:55:22] Board initialised
+[2025-06-12 11:55:25] Window closed
+[2025-06-12 11:57:44] Created Sudoku Board
+[2025-06-12 11:57:44] Save manager created
+[2025-06-12 11:57:44] Graphics handler created. Window opened
+[2025-06-12 11:57:50] Board initialised
+[2025-06-12 11:57:50] Game loaded from file 4
+[2025-06-12 11:57:55] Window closed
+[2025-06-12 12:22:28] Created Sudoku Board
+[2025-06-12 12:22:28] Save manager created
+[2025-06-12 12:22:29] Graphics handler created. Window opened
+[2025-06-12 12:22:30] Created board validator
+[2025-06-12 12:22:30] Created Board_generator
+[2025-06-12 12:22:30] Board filled
+[2025-06-12 12:30:15] Created Sudoku Board
+[2025-06-12 12:30:15] Save manager created
+[2025-06-12 12:30:15] Graphics handler created. Window opened
+[2025-06-12 12:30:17] Created board validator
+[2025-06-12 12:30:17] Created Board_generator
+[2025-06-12 12:30:17] Board filled
+[2025-06-12 12:30:18] Puzzle generated
+[2025-06-12 12:30:18] Board initialised
+[2025-06-12 12:30:22] Window closed
+[2025-06-12 13:30:56] Created Sudoku Board
+[2025-06-12 13:30:56] Save manager created
+[2025-06-12 13:30:57] Graphics handler created. Window opened
+[2025-06-12 13:32:26] Board initialised
+[2025-06-12 13:32:26] Game loaded from file 4
+[2025-06-12 13:33:44] Window closed
+[2025-06-25 13:49:59] Created Sudoku Board
+[2025-06-25 13:49:59] Save manager created
+[2025-06-25 13:50:00] Graphics handler created. Window opened
+[2025-06-25 13:50:04] Created board validator
+[2025-06-25 13:50:04] Created Board_generator
+[2025-06-25 13:50:04] Board filled
+[2025-06-25 13:50:05] Puzzle generated
+[2025-06-25 13:50:05] Board initialised
+[2025-06-25 14:08:34] Window closed

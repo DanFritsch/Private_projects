@@ -1,0 +1,16 @@
+C:\Users\dfrit\OneDrive\Pulpit\Materiały\JA\JA projekt\Nakładanie się warstw\Nakładanie się warstw\bin\x64\Debug\Nakładanie się warstw.exe.config
+C:\Users\dfrit\OneDrive\Pulpit\Materiały\JA\JA projekt\Nakładanie się warstw\Nakładanie się warstw\bin\x64\Debug\Nakładanie się warstw.exe
+C:\Users\dfrit\OneDrive\Pulpit\Materiały\JA\JA projekt\Nakładanie się warstw\Nakładanie się warstw\bin\x64\Debug\Nakładanie się warstw.pdb
+C:\Users\dfrit\OneDrive\Pulpit\Materiały\JA\JA projekt\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.csproj.AssemblyReference.cache
+C:\Users\dfrit\OneDrive\Pulpit\Materiały\JA\JA projekt\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.csproj.CoreCompileInputs.cache
+C:\Users\dfrit\OneDrive\Pulpit\Materiały\JA\JA projekt\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.exe
+C:\Users\dfrit\OneDrive\Pulpit\Materiały\JA\JA projekt\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.pdb
+C:\Users\dfrit\OneDrive\Pulpit\Materiały\JA\JA projekt\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.exe.config
+C:\Users\dfrit\source\repos\DanFritsch\Private_projects\Nakładanie się warstw\Nakładanie się warstw\bin\x64\Debug\Nakładanie się warstw.exe.config
+C:\Users\dfrit\source\repos\DanFritsch\Private_projects\Nakładanie się warstw\Nakładanie się warstw\bin\x64\Debug\Nakładanie się warstw.exe
+C:\Users\dfrit\source\repos\DanFritsch\Private_projects\Nakładanie się warstw\Nakładanie się warstw\bin\x64\Debug\Nakładanie się warstw.pdb
+C:\Users\dfrit\source\repos\DanFritsch\Private_projects\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.csproj.AssemblyReference.cache
+C:\Users\dfrit\source\repos\DanFritsch\Private_projects\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.exe.config
+C:\Users\dfrit\source\repos\DanFritsch\Private_projects\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.csproj.CoreCompileInputs.cache
+C:\Users\dfrit\source\repos\DanFritsch\Private_projects\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.exe
+C:\Users\dfrit\source\repos\DanFritsch\Private_projects\Nakładanie się warstw\Nakładanie się warstw\obj\x64\Debug\Nakładanie się warstw.pdb

@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\mouse.hpp_FO01PME7AR9RMWQY.obj",
+            "outputs": [
+                "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\vc143.pdb",
+                "x64\\Debug\\mouse.hpp_FO01PME7AR9RMWQY.module.json",
+                "x64\\Debug\\mouse.hpp_FO01PME7AR9RMWQY.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\window\\mouse.hpp",
+                    "source-path": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\window\\mouse.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

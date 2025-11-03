@@ -167,13 +167,16 @@ void Save_manager::load_from_json(Sudoku_board& board_obj, int save_slot)
             token.erase(0, token.find_first_not_of(" \t\r\n"));
             token.erase(token.find_last_not_of(" \t\r\n") + 1);
 
-            if (section == BOARD) {
+            if (section == BOARD) 
+            {
                 board[row][col] = std::stoi(token);
             }
-            else if (section == SOLUTION) {
+            else if (section == SOLUTION) 
+            {
                 solution[row][col] = std::stoi(token);
             }
-            else if (section == EDITABLE) {
+            else if (section == EDITABLE) 
+            {
                 editable[row][col] = (token == "true");
             }
             col++;

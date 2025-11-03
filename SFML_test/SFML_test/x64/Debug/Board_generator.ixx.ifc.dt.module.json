@@ -12,7 +12,7 @@
             "provides": [
                 {
                     "logical-name": "Board_generator",
-                    "source-path": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\board_generator.ixx",
+                    "source-path": "c:\\users\\dfrit\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\board_generator.ixx",
                     "is-interface": true
                 }
             ],
