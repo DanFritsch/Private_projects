@@ -1,3 +1,21 @@
-﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(534,5): warning MSB8028: Katalog pośredni (x64\Debug\) zawiera pliki udostępnione z innego projektu (SFML_test.vcxproj). Może to spowodować niepoprawne zachowanie podczas oczyszczania i ponownej kompilacji.
-  Trwa skanowanie źródeł pod kątem zależności modułów...
-  SFML_test.vcxproj -> C:\Users\dfrit\source\repos\DanFritsch\Private_projects\SFML_test\x64\Debug\Sudoku.exe
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(534,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (SFML_test.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Scanning sources for module dependencies...
+  Graphics_module.cpp
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(22,31): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(23,32): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(24,31): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(25,33): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(178,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(191,43): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(262,39): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(276,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(289,43): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(309,51): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(329,51): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(367,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(380,43): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(393,39): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(403,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(415,43): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\SFML_test\Graphics_module.cpp(427,43): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+  SFML_test.vcxproj -> C:\Users\Boss\source\repos\DanFritsch\Private_projects\SFML_test\x64\Debug\Sudoku.exe

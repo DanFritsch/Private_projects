@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\Graphics.obj",
+            "outputs": [
+                "x64\\Release\\Graphics.hpp_FBD8EC857FF6FF24.ifc.dt.module.json",
+                "x64\\Release\\Graphics.hpp_FBD8EC857FF6FF24.ifc.dt.d.json",
+                "x64\\Release\\Graphics.hpp.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\Boss\\Documents\\SFML\\SFML-3.0.0\\include\\SFML\\Graphics.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

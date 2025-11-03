@@ -4,7 +4,21 @@
         "Source": "c:\\users\\dfrit\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\board.ixx",
         "ProvidedModule": "Board",
         "Includes": [],
-        "ImportedModules": [],
-        "ImportedHeaderUnits": []
+        "ImportedModules": [
+            {
+                "Name": "Board_generator",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\Board_generator.ixx.ifc.dt"
+            },
+            {
+                "Name": "Logger",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\Logger.ixx.ifc.dt"
+            }
+        ],
+        "ImportedHeaderUnits": [
+            {
+                "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\sstream",
+                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\sstream_44DB015F7AB045D.ifc.dt"
+            }
+        ]
     }
 }

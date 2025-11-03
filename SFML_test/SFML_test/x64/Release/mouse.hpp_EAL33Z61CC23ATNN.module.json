@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\mouse.hpp_EAL33Z61CC23ATNN.obj",
+            "outputs": [
+                "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\vc143.pdb",
+                "x64\\Release\\mouse.hpp_EAL33Z61CC23ATNN.module.json",
+                "x64\\Release\\mouse.hpp_EAL33Z61CC23ATNN.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\mouse.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\mouse.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

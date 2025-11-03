@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\numeric.obj",
+            "outputs": [
+                "x64\\Release\\numeric_E3EB76790793D9AF.ifc.dt.module.json",
+                "x64\\Release\\numeric_E3EB76790793D9AF.ifc.dt.d.json",
+                "x64\\Release\\numeric.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\include\\numeric",
+                    "source-path": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\numeric",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

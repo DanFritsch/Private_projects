@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\Board.obj",
+            "outputs": [
+                "x64\\Release\\Board.ixx.ifc.dt.module.json",
+                "x64\\Release\\Board.ixx.ifc.dt.d.json",
+                "x64\\Release\\Board.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Board",
+                    "source-path": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\board.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "Board_generator"
+                },
+                {
+                    "logical-name": "Logger"
+                }
+            ]
+        }
+    ]
+}

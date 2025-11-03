@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\keyboard.hpp_3HR0A62EMOVRMIDL.obj",
+            "outputs": [
+                "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Release\\vc143.pdb",
+                "x64\\Release\\keyboard.hpp_3HR0A62EMOVRMIDL.module.json",
+                "x64\\Release\\keyboard.hpp_3HR0A62EMOVRMIDL.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\keyboard.hpp",
+                    "source-path": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\keyboard.hpp",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
