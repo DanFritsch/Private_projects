@@ -13,17 +13,34 @@ namespace Nakładanie_się_warstw
     public class ImageEditor
     {
         private Bitmap bitmap;
-        [DllImport("Nakładanie_Asm.dll")]
-        unsafe
-        private static extern int MyProc1(IntPtr scan0, int stride, int x, int y);
-        //private static extern int MyProc1(int a, int b);
-        //private static extern int MyProc2(int a, int b);
+        [DllImport("C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nakładanie się warstw\\x64\\Debug\\Nakładanie_Asm.dll")]
+        private static extern void SetPixelAsm(IntPtr scan0, int stride, int x, int y);
 
         public ImageEditor(string imagePath)
         {
             bitmap = new Bitmap(imagePath);
         }
 
+        public void MultiThreadEdit(int threadCount = 0)
+        {
+            if (threadCount <= 0)
+                threadCount = Environment.ProcessorCount;
+
+            Rectangle rect = new Rectangle(0, 0, bitmap.Width, bitmap.Height);
+            var bmpData = bitmap.LockBits(rect, ImageLockMode.ReadWrite, bitmap.PixelFormat);
+            IntPtr scan0 = bmpData.Scan0;
+            int stride = bmpData.Stride;
+            int height = bitmap.Height;
+            int width = bitmap.Width;
+
+            Parallel.For(0, height, new ParallelOptions { MaxDegreeOfParallelism = threadCount }, y =>
+            {
+                for (int x = 0; x < width/2; x++)
+                    SetPixelAsm(scan0, stride, x, y);
+            });
+
+            bitmap.UnlockBits(bmpData);
+        }
         public void SetPixelRed(int x, int y)
         {
             
@@ -41,23 +58,12 @@ namespace Nakładanie_się_warstw
                 int bytesPerPixel = 4;
                 int rowStart = y * stride;
 
-
-                //{
-                //    int i = 0;
-                //    rgbValues[i + 0] = 0;   // Blue
-                //    rgbValues[i + 1] = 0;   // Green
-                //    rgbValues[i + 2] = 255; // Red
-                //    rgbValues[i + 3] = 255; // Alpha
-                //}
-
                 unsafe
                 {
                     fixed (byte* p = rgbValues)
                     {
-                        int b2 = 1;
-                        MyProc1((IntPtr)p, stride, x, y);
-                        //b2 = MyProc1(5, 3);
-                        Console.WriteLine(Convert.ToString(b2));
+                        for (int i = 0; i < bitmap.Width; i++)
+                            SetPixelAsm((IntPtr)p, stride, i, y);
                     }
                 }
 

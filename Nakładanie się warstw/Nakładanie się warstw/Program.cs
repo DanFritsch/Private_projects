@@ -12,12 +12,14 @@ namespace Nakładanie_się_warstw
     {
         static void Main(string[] args)
         {
-            string projectDir = Directory.GetParent(AppDomain.CurrentDomain.BaseDirectory).Parent.Parent.FullName;
+            string projectDir = Directory.GetParent(AppDomain.CurrentDomain.BaseDirectory).Parent.Parent.Parent.Parent.FullName;
             string source = Path.Combine(projectDir, "Eddie_lowres.bmp");
             var editor = new ImageEditor(source);
-            editor.SetPixelRed(45, 33);
-            //for (int i = 0; i < 45; i++) { editor.SetPixelRednoAsm(i, 33); }
+            //editor.SetPixelRed(45, 33);
+            editor.MultiThreadEdit();
             editor.Save(Path.Combine(projectDir, "Wyjscie.bmp"));
+            projectDir = Directory.GetParent(AppDomain.CurrentDomain.BaseDirectory).Parent.Parent.Parent.Parent.FullName;
+            Console.WriteLine(projectDir);
         }
     }
 }

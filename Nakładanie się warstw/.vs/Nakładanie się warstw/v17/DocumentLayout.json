@@ -1,25 +1,25 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\",
+  "WorkspaceRootPath": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F297644B-F3C6-4582-82E8-7C650A8F32C8}|Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj|C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\nak\u0142adanie si\u0119 warstw\\imageeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F297644B-F3C6-4582-82E8-7C650A8F32C8}|Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj|C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\nak\u0142adanie si\u0119 warstw\\imageeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F297644B-F3C6-4582-82E8-7C650A8F32C8}|Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj|solutionrelative:nak\u0142adanie si\u0119 warstw\\imageeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{809C1D6C-8231-4D29-9B0F-FD1420ACD4FC}|Nak\u0142adanie_Asm\\Nak\u0142adanie_Asm.vcxproj|C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{F297644B-F3C6-4582-82E8-7C650A8F32C8}|Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj|C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\nak\u0142adanie si\u0119 warstw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F297644B-F3C6-4582-82E8-7C650A8F32C8}|Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj|solutionrelative:nak\u0142adanie si\u0119 warstw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809C1D6C-8231-4D29-9B0F-FD1420ACD4FC}|Nak\u0142adanie_Asm\\Nak\u0142adanie_Asm.vcxproj|C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{809C1D6C-8231-4D29-9B0F-FD1420ACD4FC}|Nak\u0142adanie_Asm\\Nak\u0142adanie_Asm.vcxproj|solutionrelative:Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{809C1D6C-8231-4D29-9B0F-FD1420ACD4FC}|Nak\u0142adanie_Asm\\Nak\u0142adanie_Asm.vcxproj|C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.def||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{809C1D6C-8231-4D29-9B0F-FD1420ACD4FC}|Nak\u0142adanie_Asm\\Nak\u0142adanie_Asm.vcxproj|C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.def||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{809C1D6C-8231-4D29-9B0F-FD1420ACD4FC}|Nak\u0142adanie_Asm\\Nak\u0142adanie_Asm.vcxproj|solutionrelative:Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.def||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Nak\u0142adanie si\u0119 warstw||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F297644B-F3C6-4582-82E8-7C650A8F32C8}|Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj|C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\nak\u0142adanie si\u0119 warstw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F297644B-F3C6-4582-82E8-7C650A8F32C8}|Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj|solutionrelative:nak\u0142adanie si\u0119 warstw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -29,45 +29,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Nak\u0142adanie si\u0119 warstw",
-              "DocumentMoniker": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj",
+              "DocumentMoniker": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj",
               "RelativeDocumentMoniker": "Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj",
-              "ToolTip": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj",
+              "ToolTip": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj",
               "RelativeToolTip": "Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-11-02T20:41:06.098Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Nak\u0142adanie_asm.def",
-              "DocumentMoniker": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.def",
+              "DocumentMoniker": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.def",
               "RelativeDocumentMoniker": "Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.def",
-              "ToolTip": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.def",
+              "ToolTip": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.def",
               "RelativeToolTip": "Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.def",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001913|",
               "WhenOpened": "2025-11-02T12:17:37.846Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Nak\u0142adanie_asm.asm",
-              "DocumentMoniker": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.asm",
+              "DocumentMoniker": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.asm",
               "RelativeDocumentMoniker": "Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.asm",
-              "ToolTip": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.asm",
+              "ToolTip": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.asm",
               "RelativeToolTip": "Nak\u0142adanie_Asm\\Nak\u0142adanie_asm.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-11-02T12:17:38.861Z",
               "EditorCaption": ""
@@ -76,26 +72,27 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "ImageEditor.cs",
-              "DocumentMoniker": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\ImageEditor.cs",
+              "DocumentMoniker": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\ImageEditor.cs",
               "RelativeDocumentMoniker": "Nak\u0142adanie si\u0119 warstw\\ImageEditor.cs",
-              "ToolTip": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\ImageEditor.cs",
+              "ToolTip": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\ImageEditor.cs",
               "RelativeToolTip": "Nak\u0142adanie si\u0119 warstw\\ImageEditor.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAADkAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-02T12:12:21.962Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\Program.cs",
               "RelativeDocumentMoniker": "Nak\u0142adanie si\u0119 warstw\\Program.cs",
-              "ToolTip": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\Program.cs",
+              "ToolTip": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nak\u0142adanie si\u0119 warstw\\Nak\u0142adanie si\u0119 warstw\\Program.cs",
               "RelativeToolTip": "Nak\u0142adanie si\u0119 warstw\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABOAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-02T12:12:19.534Z"
+              "WhenOpened": "2025-11-02T12:12:19.534Z",
+              "EditorCaption": ""
             }
           ]
         }
