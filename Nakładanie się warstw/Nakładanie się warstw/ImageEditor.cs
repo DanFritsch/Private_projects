@@ -14,7 +14,10 @@ namespace Nakładanie_się_warstw
     {
         private Bitmap bitmap;
         [DllImport("Nakładanie_Asm.dll")]
-        private static extern void MyProc1(IntPtr scan0, int stride, int x, int y);
+        unsafe
+        private static extern int MyProc1(IntPtr scan0, int stride, int x, int y);
+        //private static extern int MyProc1(int a, int b);
+        //private static extern int MyProc2(int a, int b);
 
         public ImageEditor(string imagePath)
         {
@@ -38,9 +41,9 @@ namespace Nakładanie_się_warstw
                 int bytesPerPixel = 4;
                 int rowStart = y * stride;
 
-                
+
                 //{
-                //    int i = rowStart + x * bytesPerPixel;
+                //    int i = 0;
                 //    rgbValues[i + 0] = 0;   // Blue
                 //    rgbValues[i + 1] = 0;   // Green
                 //    rgbValues[i + 2] = 255; // Red
@@ -51,7 +54,10 @@ namespace Nakładanie_się_warstw
                 {
                     fixed (byte* p = rgbValues)
                     {
+                        int b2 = 1;
                         MyProc1((IntPtr)p, stride, x, y);
+                        //b2 = MyProc1(5, 3);
+                        Console.WriteLine(Convert.ToString(b2));
                     }
                 }
 
