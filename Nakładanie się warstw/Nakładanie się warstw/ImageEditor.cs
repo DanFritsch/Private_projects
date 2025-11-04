@@ -13,7 +13,7 @@ namespace Nakładanie_się_warstw
     public class ImageEditor
     {
         private Bitmap bitmap;
-        [DllImport("C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Nakładanie się warstw\\x64\\Debug\\Nakładanie_Asm.dll")]
+        [DllImport("C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Nakładanie się warstw\\x64\\Debug\\Nakładanie_Asm.dll")]
         private static extern void SetPixelAsm(IntPtr scan0, int stride, int x, int y);
 
         public ImageEditor(string imagePath)
@@ -33,14 +33,24 @@ namespace Nakładanie_się_warstw
             int height = bitmap.Height;
             int width = bitmap.Width;
 
-            Parallel.For(0, height, new ParallelOptions { MaxDegreeOfParallelism = threadCount }, y =>
+            int rowsPerThread = height / threadCount;
+            Parallel.For(0, threadCount, i =>
             {
-                for (int x = 0; x < width/2; x++)
-                    SetPixelAsm(scan0, stride, x, y);
+                int startY = i * rowsPerThread;
+                int endY = (i == threadCount - 1) ? height : startY + rowsPerThread;
+
+                for (int y = startY; y < endY; y++)
+                {
+                    for (int x = 0; x < width; x++)
+                    {
+                        SetPixelAsm(scan0, stride, x, y);
+                    }
+                }
             });
 
             bitmap.UnlockBits(bmpData);
         }
+
         public void SetPixelRed(int x, int y)
         {
             

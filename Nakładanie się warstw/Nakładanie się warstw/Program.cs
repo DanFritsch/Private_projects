@@ -18,8 +18,6 @@ namespace Nakładanie_się_warstw
             //editor.SetPixelRed(45, 33);
             editor.MultiThreadEdit();
             editor.Save(Path.Combine(projectDir, "Wyjscie.bmp"));
-            projectDir = Directory.GetParent(AppDomain.CurrentDomain.BaseDirectory).Parent.Parent.Parent.Parent.FullName;
-            Console.WriteLine(projectDir);
         }
     }
 }
