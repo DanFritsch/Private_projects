@@ -33,6 +33,7 @@ namespace Nakładanie_się_warstw
             int height = bitmap.Height;
             int width = bitmap.Width;
 
+            Console.WriteLine(threadCount);
             int rowsPerThread = height / threadCount;
             Parallel.For(0, threadCount, i =>
             {
