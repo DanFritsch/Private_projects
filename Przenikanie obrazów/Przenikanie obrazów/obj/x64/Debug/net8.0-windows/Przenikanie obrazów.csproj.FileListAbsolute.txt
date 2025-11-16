@@ -1,0 +1,19 @@
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\bin\x64\Debug\net8.0-windows\Przenikanie obrazów.exe
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\bin\x64\Debug\net8.0-windows\Przenikanie obrazów.deps.json
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\bin\x64\Debug\net8.0-windows\Przenikanie obrazów.runtimeconfig.json
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\bin\x64\Debug\net8.0-windows\Przenikanie obrazów.dll
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\bin\x64\Debug\net8.0-windows\Przenikanie obrazów.pdb
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie obrazów.csproj.GenerateResource.cache
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie obrazów.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie obrazów.AssemblyInfoInputs.cache
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie obrazów.AssemblyInfo.cs
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie obrazów.csproj.CoreCompileInputs.cache
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie obrazów.sourcelink.json
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie obrazów.dll
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\refint\Przenikanie obrazów.dll
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie obrazów.pdb
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie obrazów.genruntimeconfig.cache
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\ref\Przenikanie obrazów.dll
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie_obrazów.Properties.Resources.resources
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\obj\x64\Debug\net8.0-windows\Przenikanie_obrazów.Form1.resources
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\Przenikanie obrazów\bin\x64\Debug\net8.0-windows\Przenikanie.dll
