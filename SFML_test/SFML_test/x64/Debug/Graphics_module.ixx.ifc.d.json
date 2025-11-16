@@ -1,55 +1,55 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\graphics_module.ixx",
+        "Source": "c:\\users\\dfrit\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\graphics_module.ixx",
         "ProvidedModule": "Graphics_module",
         "Includes": [],
         "ImportedModules": [
             {
                 "Name": "Board",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\Board.ixx.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\Board.ixx.ifc"
             },
             {
                 "Name": "Save_manager",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\Save_manager.ixx.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\Save_manager.ixx.ifc"
             },
             {
                 "Name": "Logger",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\Logger.ixx.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\Logger.ixx.ifc"
             }
         ],
         "ImportedHeaderUnits": [
             {
-                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\graphics.hpp_YZVYT5JN3OCDJV9H.ifc"
+                "Header": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\graphics.hpp",
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\graphics.hpp_4IH42B9Z05CTQP5Z.ifc"
             },
             {
-                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics\\color.hpp",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\color.hpp_0V48SPSCYU8I81OF.ifc"
+                "Header": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\graphics\\color.hpp",
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\color.hpp_Q7ZRBC90H0JJBD1R.ifc"
             },
             {
-                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\graphics\\font.hpp",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\font.hpp_VGJ1XCXKINNWYZKY.ifc"
+                "Header": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\graphics\\font.hpp",
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\font.hpp_GW2QAMCDZMVSODI3.ifc"
             },
             {
-                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\mouse.hpp",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\mouse.hpp_EAL33Z61CC23ATNN.ifc"
+                "Header": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\window\\mouse.hpp",
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\mouse.hpp_FO01PME7AR9RMWQY.ifc"
             },
             {
-                "Header": "c:\\users\\boss\\documents\\sfml\\sfml-3.0.0\\include\\sfml\\window\\keyboard.hpp",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\keyboard.hpp_3HR0A62EMOVRMIDL.ifc"
+                "Header": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\window\\keyboard.hpp",
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\keyboard.hpp_O9UXT9Z4P0HLN8T3.ifc"
             },
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\sstream",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\sstream_VYR2YW4NFEVNKM3H.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\sstream_VYR2YW4NFEVNKM3H.ifc"
             },
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\vector",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\vector_11MMQ55SQ2ZS5YTH.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\vector_11MMQ55SQ2ZS5YTH.ifc"
             },
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\algorithm",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\algorithm_SP1RHJ5439M4LXYO.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\algorithm_SP1RHJ5439M4LXYO.ifc"
             }
         ]
     }

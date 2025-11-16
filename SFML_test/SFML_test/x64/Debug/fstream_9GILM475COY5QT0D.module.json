@@ -5,7 +5,7 @@
         {
             "primary-output": "x64\\Debug\\fstream_9GILM475COY5QT0D.obj",
             "outputs": [
-                "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\vc143.pdb",
+                "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\vc143.pdb",
                 "x64\\Debug\\fstream_9GILM475COY5QT0D.module.json",
                 "x64\\Debug\\fstream_9GILM475COY5QT0D.ifc"
             ],

@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\window\\keyboard.hpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\window\\export.hpp",
+            "c:\\users\\dfrit\\source\\sfml-3.0.0-windows-vc17-64-bit\\sfml-3.0.0\\include\\sfml\\config.hpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

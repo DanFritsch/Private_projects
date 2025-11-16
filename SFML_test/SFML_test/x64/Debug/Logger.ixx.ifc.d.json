@@ -1,34 +1,34 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\logger.ixx",
+        "Source": "c:\\users\\dfrit\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\logger.ixx",
         "ProvidedModule": "Logger",
         "Includes": [],
         "ImportedModules": [],
         "ImportedHeaderUnits": [
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\string",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\string_FWH3GMMHL0TFLYQ5.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\string_FWH3GMMHL0TFLYQ5.ifc"
             },
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\filesystem",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\filesystem_XELD0V0JZCBJZWL9.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\filesystem_XELD0V0JZCBJZWL9.ifc"
             },
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\fstream",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\fstream_9GILM475COY5QT0D.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\fstream_9GILM475COY5QT0D.ifc"
             },
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\chrono",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\chrono_MNH1GUQ93T930YXO.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\chrono_MNH1GUQ93T930YXO.ifc"
             },
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\iomanip",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\iomanip_2PF3DWKHCCD2TZY0.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\iomanip_2PF3DWKHCCD2TZY0.ifc"
             },
             {
                 "Header": "c:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.43.34808\\include\\sstream",
-                "BMI": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\sstream_VYR2YW4NFEVNKM3H.ifc"
+                "BMI": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\SFML_test\\SFML_test\\x64\\Debug\\sstream_VYR2YW4NFEVNKM3H.ifc"
             }
         ]
     }

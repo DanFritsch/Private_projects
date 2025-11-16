@@ -12,7 +12,7 @@
             "provides": [
                 {
                     "logical-name": "Save_manager",
-                    "source-path": "c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\save_manager.ixx",
+                    "source-path": "c:\\users\\dfrit\\source\\repos\\danfritsch\\private_projects\\sfml_test\\sfml_test\\save_manager.ixx",
                     "is-interface": true
                 }
             ],
