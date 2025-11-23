@@ -64,8 +64,8 @@ namespace Przenikanie_obrazów
 
         public long multiThreadEdit(bool useAsm = true, int threadCount = 0)
         {
-            var sw = Stopwatch.StartNew();
 
+            threadCount = 4;
             if (threadCount <= 0)
                 threadCount = Environment.ProcessorCount;
 
@@ -81,6 +81,9 @@ namespace Przenikanie_obrazów
 
             int baseRows = height / threadCount;
             int extra = height % threadCount;
+
+
+            var sw = Stopwatch.StartNew();
 
             Parallel.For(0, threadCount, i =>
             {
@@ -104,10 +107,11 @@ namespace Przenikanie_obrazów
                     SetPixelsCpp(scan0, begin, end);
                 }
             });
-            
-            result.UnlockBits(bmpData);
 
             sw.Stop();
+
+            result.UnlockBits(bmpData);
+
             return sw.ElapsedMilliseconds;
         }
 
