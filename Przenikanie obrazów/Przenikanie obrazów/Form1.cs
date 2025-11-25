@@ -12,19 +12,9 @@ namespace Przenikanie_obrazów
         }
         public void updateDisplay()
         {
-            //if (editor.isTopLoaded() && editor.isBottomLoaded())
-            //{
-            //    if (AsmSelector.SelectedItem == "Używaj Asm")
-            //        editor.multiThreadEdit(true);
-            //    else
-            //        editor.multiThreadEdit(false);
-            //}
-            //else 
-            //    editor.displaySingleLayer();
-
-            editor.displaySingleLayer();
-
             InputDisplay.Image = (editor.getResult());
+            TopLayerImage.Image = (editor.getTop());
+            BottomLayerImage.Image = (editor.getBottom());
         }
         private void ChooseTop_Click(object sender, EventArgs e)
         {
@@ -81,10 +71,11 @@ namespace Przenikanie_obrazów
         private void EditImageButton_Click(object sender, EventArgs e)
         {
             long time;
+            double opacity = (Double)OpacitySlider.Value / 100;
             if (AsmSelector.SelectedItem == "Używaj Asm")
-                time = editor.multiThreadEdit(true);
+                time = editor.multiThreadEdit(true, opacity);
             else
-                time = editor.multiThreadEdit(false);
+                time = editor.multiThreadEdit(false, opacity);
             updateDisplay();
             MessageBox.Show("Obraz przetworzono w " + time + " milisekund.");
         }
@@ -104,6 +95,9 @@ namespace Przenikanie_obrazów
             }
         }
 
-        
+        private void OpacitySlider_Scroll(object sender, EventArgs e)
+        {
+            OpacityLabel.Text = "Opacity: " + OpacitySlider.Value.ToString() + "%";
+        }
     }
 }
