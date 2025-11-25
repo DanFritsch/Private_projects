@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Przenikanie obrazów")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ef986e01ee2be93b8e3c482820a283e6bd6b7b2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+33f7c07362d668afcb68d70e12535abf14ac1213")]
 [assembly: System.Reflection.AssemblyProductAttribute("Przenikanie obrazów")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Przenikanie obrazów")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
