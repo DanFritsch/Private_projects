@@ -34,7 +34,14 @@
             SaveButton = new Button();
             ChooseBottom = new Button();
             AsmSelector = new ComboBox();
+            TopLayerImage = new PictureBox();
+            BottomLayerImage = new PictureBox();
+            OpacitySlider = new TrackBar();
+            OpacityLabel = new Label();
             ((System.ComponentModel.ISupportInitialize)InputDisplay).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)TopLayerImage).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)BottomLayerImage).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)OpacitySlider).BeginInit();
             SuspendLayout();
             // 
             // ChooseTop
@@ -43,7 +50,7 @@
             ChooseTop.Name = "ChooseTop";
             ChooseTop.Size = new Size(141, 23);
             ChooseTop.TabIndex = 0;
-            ChooseTop.Text = "Wybierz górną warstwę";
+            ChooseTop.Text = "Choose top layer";
             ChooseTop.UseVisualStyleBackColor = true;
             ChooseTop.Click += ChooseTop_Click;
             // 
@@ -54,7 +61,7 @@
             InputDisplay.BorderStyle = BorderStyle.FixedSingle;
             InputDisplay.Location = new Point(184, 27);
             InputDisplay.Name = "InputDisplay";
-            InputDisplay.Size = new Size(545, 324);
+            InputDisplay.Size = new Size(688, 370);
             InputDisplay.SizeMode = PictureBoxSizeMode.Zoom;
             InputDisplay.TabIndex = 1;
             InputDisplay.TabStop = false;
@@ -66,7 +73,7 @@
             EditImageButton.Name = "EditImageButton";
             EditImageButton.Size = new Size(141, 23);
             EditImageButton.TabIndex = 2;
-            EditImageButton.Text = "Przenikanie";
+            EditImageButton.Text = "Overlay";
             EditImageButton.UseVisualStyleBackColor = true;
             EditImageButton.Click += EditImageButton_Click;
             // 
@@ -77,7 +84,7 @@
             SaveButton.Name = "SaveButton";
             SaveButton.Size = new Size(141, 23);
             SaveButton.TabIndex = 3;
-            SaveButton.Text = "Zapisz";
+            SaveButton.Text = "Save";
             SaveButton.UseVisualStyleBackColor = true;
             SaveButton.Click += SaveButton_Click;
             // 
@@ -87,7 +94,7 @@
             ChooseBottom.Name = "ChooseBottom";
             ChooseBottom.Size = new Size(141, 23);
             ChooseBottom.TabIndex = 4;
-            ChooseBottom.Text = "Wybierz dolną warstwę";
+            ChooseBottom.Text = "Choose bottom layer";
             ChooseBottom.UseVisualStyleBackColor = true;
             ChooseBottom.Click += ChooseBottom_Click;
             // 
@@ -101,11 +108,58 @@
             AsmSelector.Size = new Size(141, 23);
             AsmSelector.TabIndex = 5;
             // 
+            // TopLayerImage
+            // 
+            TopLayerImage.BackColor = SystemColors.InactiveCaptionText;
+            TopLayerImage.BackgroundImageLayout = ImageLayout.Center;
+            TopLayerImage.BorderStyle = BorderStyle.FixedSingle;
+            TopLayerImage.Location = new Point(906, 27);
+            TopLayerImage.Name = "TopLayerImage";
+            TopLayerImage.Size = new Size(254, 140);
+            TopLayerImage.SizeMode = PictureBoxSizeMode.Zoom;
+            TopLayerImage.TabIndex = 6;
+            TopLayerImage.TabStop = false;
+            // 
+            // BottomLayerImage
+            // 
+            BottomLayerImage.BackColor = SystemColors.InactiveCaptionText;
+            BottomLayerImage.BackgroundImageLayout = ImageLayout.Center;
+            BottomLayerImage.BorderStyle = BorderStyle.FixedSingle;
+            BottomLayerImage.Location = new Point(906, 257);
+            BottomLayerImage.Name = "BottomLayerImage";
+            BottomLayerImage.Size = new Size(254, 140);
+            BottomLayerImage.SizeMode = PictureBoxSizeMode.Zoom;
+            BottomLayerImage.TabIndex = 7;
+            BottomLayerImage.TabStop = false;
+            // 
+            // OpacitySlider
+            // 
+            OpacitySlider.Location = new Point(430, 414);
+            OpacitySlider.Maximum = 100;
+            OpacitySlider.Name = "OpacitySlider";
+            OpacitySlider.Size = new Size(442, 45);
+            OpacitySlider.TabIndex = 8;
+            OpacitySlider.Value = 50;
+            OpacitySlider.Scroll += OpacitySlider_Scroll;
+            // 
+            // OpacityLabel
+            // 
+            OpacityLabel.AutoSize = true;
+            OpacityLabel.Location = new Point(244, 414);
+            OpacityLabel.Name = "OpacityLabel";
+            OpacityLabel.Size = new Size(76, 15);
+            OpacityLabel.TabIndex = 9;
+            OpacityLabel.Text = "Opacity: 50%";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(1202, 479);
+            Controls.Add(OpacityLabel);
+            Controls.Add(OpacitySlider);
+            Controls.Add(BottomLayerImage);
+            Controls.Add(TopLayerImage);
             Controls.Add(AsmSelector);
             Controls.Add(ChooseBottom);
             Controls.Add(SaveButton);
@@ -115,7 +169,11 @@
             Name = "Form1";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)InputDisplay).EndInit();
+            ((System.ComponentModel.ISupportInitialize)TopLayerImage).EndInit();
+            ((System.ComponentModel.ISupportInitialize)BottomLayerImage).EndInit();
+            ((System.ComponentModel.ISupportInitialize)OpacitySlider).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -126,5 +184,9 @@
         private Button SaveButton;
         private Button ChooseBottom;
         private ComboBox AsmSelector;
+        private PictureBox TopLayerImage;
+        private PictureBox BottomLayerImage;
+        private TrackBar OpacitySlider;
+        private Label OpacityLabel;
     }
 }

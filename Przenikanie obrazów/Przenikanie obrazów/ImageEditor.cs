@@ -23,8 +23,7 @@ namespace Przenikanie_obrazów
         private static extern void SetPixelsAsm(IntPtr scan0, int begin, int end);
 
         [DllImport("PrzenikanieCpp.dll", CallingConvention = CallingConvention.Cdecl)]
-        private static extern void SetPixelsCpp(IntPtr scan0, int begin, int end);
-
+        private static extern void SetPixelsCpp(IntPtr res,IntPtr top, int begin, int end, int stride, double ratio);
 
         public void loadTop(string imagePath)
         {
@@ -48,36 +47,41 @@ namespace Przenikanie_obrazów
         {
             return result;
         }
+        public Bitmap getTop()
+        {
+            return top;
+        }
+        public Bitmap getBottom()
+        {
+            return bottom;
+        }
 
         public void setOpacity(double opacityAmount)
         {
             opacity = opacityAmount;
         }
 
-        public void displaySingleLayer()
+        public long multiThreadEdit(bool useAsm, double opacity, int threadCount = 0)
         {
-            if (bottomLoaded)
-                result = bottom;
-            else if (topLoaded)
-                result = top;
-        }
-
-        public long multiThreadEdit(bool useAsm = true, int threadCount = 0)
-        {
-
-            threadCount = 4;
             if (threadCount <= 0)
                 threadCount = Environment.ProcessorCount;
 
-            displaySingleLayer();
+            result = (Bitmap)bottom.Clone();
+
+            if (top.PixelFormat != result.PixelFormat)
+                throw new InvalidOperationException("Formats must match");
 
             int height = result.Height;
             int width = result.Width;
             int rowsPerThread = height / threadCount;
             Rectangle rect = new Rectangle(0, 0, result.Width, result.Height);
-            var bmpData = result.LockBits(rect, ImageLockMode.ReadWrite, result.PixelFormat);
-            IntPtr scan0 = bmpData.Scan0;
-            int stride = bmpData.Stride;
+
+            var resData = result.LockBits(rect, ImageLockMode.ReadWrite, result.PixelFormat);
+            var topData = top.LockBits(rect, ImageLockMode.ReadOnly, top.PixelFormat);
+
+            IntPtr scan0Res = resData.Scan0;
+            IntPtr scan0Top = topData.Scan0;
+            int stride = resData.Stride;
 
             int baseRows = height / threadCount;
             int extra = height % threadCount;
@@ -92,37 +96,28 @@ namespace Przenikanie_obrazów
                 int firstRow = (baseRows * i) + Math.Min(i, extra);
                 int lastRow = firstRow + rowsForThisThread;
 
+                int rowBytes = width * 4;
+                int begin = firstRow * rowBytes;
+                int end = lastRow * rowBytes;
+
                 if (useAsm)
                 {
-                    int begin = firstRow * stride;
-                    int end = lastRow * stride;
-
-                    SetPixelsAsm(scan0, begin, end);
+                    SetPixelsAsm(scan0Res, begin, end);
                 }
                 else
                 {
-                    int begin = firstRow * stride;
-                    int end = lastRow * stride;
+                    SetPixelsCpp(scan0Res, scan0Top, begin, end, stride, opacity);
 
-                    SetPixelsCpp(scan0, begin, end);
                 }
             });
 
             sw.Stop();
 
-            result.UnlockBits(bmpData);
+            top.UnlockBits(topData);
+            result.UnlockBits(resData);
 
             return sw.ElapsedMilliseconds;
         }
-
-        public void setRowsAsm(IntPtr scan0, int stride, int firstRow, int lastRow)
-        {
-            int begin = firstRow * stride;
-            int end = lastRow * stride;
-
-            SetPixelsAsm(scan0, begin, end);
-        }
-
 
         public void Save(string outputPath)
         {
@@ -131,5 +126,3 @@ namespace Przenikanie_obrazów
     }
 
 }
-
-

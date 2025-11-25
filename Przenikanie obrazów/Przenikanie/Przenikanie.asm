@@ -1,4 +1,4 @@
-
+﻿
 .code
 SetPixelsAsm proc
 ; rcx = scan0, rdx = begin, r8 = end
