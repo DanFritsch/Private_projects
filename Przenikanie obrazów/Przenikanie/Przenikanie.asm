@@ -3,6 +3,7 @@
 SetPixelsAsm proc
 ; rcx = scan0, rdx = begin, r8 = end
 add rcx, rdx        ; start pointer = scan0 + begin
+
 mov r9, rdx         ; counter pointer
 
 ROW_LOOP:
@@ -26,4 +27,4 @@ ret
 SetPixelsAsm endp
 
 
-end
+END
