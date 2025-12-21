@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MyAiHelp</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+<body>
+
+    <div id="menu" style="width:100%;height:40pt; background-color:navy">Menu<br></div>
+    <script src="generateMenu.js"></script>
+
+    <div id="content" style="width:100%;height:auto; min-height:500pt; background-color:#31475D; padding-bottom: 20px;">
+
+        <form id="searchForm">
+            <fieldset>
+                <legend>Typ Danych Wejściowych</legend>
+                <input type="checkbox" id="input-type-text" name="inputText" value="Tekst">
+                <label for="input-type-text"> Tekst</label><br>
+                <input type="checkbox" id="input-type-image" name="inputImage" value="Obraz">
+                <label for="input-type-image"> Obraz</label><br>
+                <input type="checkbox" id="input-type-audio" name="inputAudio" value="Dźwięk">
+                <label for="input-type-audio"> Dźwięk</label><br> <input type="checkbox" id="input-type-other" name="inputOther" value="Inny">
+                <label for="input-type-other"> Inny</label><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Typ Danych Wyjściowych</legend>
+                <input type="checkbox" id="output-type-text" name="outputText" value="Tekst">
+                <label for="output-type-text"> Tekst</label><br>
+                <input type="checkbox" id="output-type-image" name="outputImage" value="Obraz">
+                <label for="output-type-image"> Obraz</label><br>
+                <input type="checkbox" id="output-type-audio" name="outputAudio" value="Dźwięk">
+                <label for="output-type-audio"> Dźwięk</label><br> <input type="checkbox" id="output-type-other" name="outputOther" value="Inny">
+                <label for="output-type-other"> Inny</label><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Zakres Cenowy</legend>
+                <label for="minPrice">Minimalna Cena</label>
+                <input id="minPrice" type="number" name="minPrice">zł<br>
+
+                <label for="maxPrice">Maksymalna Cena</label>
+                <input id="maxPrice" type="number" name="maxPrice">zł<br>
+            </fieldset>
+
+            <script src="extendCryteria.js"></script>
+
+            <br>
+            <input type="submit" value="Szukaj">
+        </form>
+
+        <br><hr><br>
+
+        <table style="border: 1px solid black; width: 100%; border-collapse: collapse; background-color: white; color: black;">
+            <thead>
+                <tr style="background-color: #ddd; font-weight: bold;">
+                    <td style="border: 1px solid black; padding: 5px;">Nazwa Modelu</td>
+                    <td style="border: 1px solid black; padding: 5px;">Typy danych wejścia</td>
+                    <td style="border: 1px solid black; padding: 5px;">Typy danych wyjścia</td>
+                    <td style="border: 1px solid black; padding: 5px;">Pricing</td>
+                </tr>
+            </thead>
+            <tbody id="resultsTable">
+                <tr><td colspan="4" style="text-align:center;">Ładowanie...</td></tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <script>
+        fetch('/api/narzedzia')
+            .then(response => {
+                if (!response.ok) throw new Error('Blad sieci');
+                return response.json();
+            })
+            .then(data => {
+                const tableBody = document.getElementById('resultsTable');
+                tableBody.innerHTML = '';
+
+                if (data.length === 0) {
+                    tableBody.innerHTML = '<tr><td colspan="4" style="text-align:center;">Brak danych w bazie.</td></tr>';
+                    return;
+                }
+
+                data.forEach(item => {
+                    const row = document.createElement('tr');
+
+                    row.innerHTML = `
+                                <td style="font-weight:bold;">${item.model_name}</td>
+                                <td>${item.input_types || 'Brak danych'}</td>
+                                <td>${item.output_types || 'Brak danych'}</td>
+                                <td>${item.price ? item.price + ' zł' : 'Darmowe / Brak ceny'}</td>
+                            `;
+
+                    tableBody.appendChild(row);
+                });
+            })
+            .catch(error => {
+                console.error('Blad:', error);
+                document.getElementById('resultsTable').innerHTML =
+                    '<tr><td colspan="4" style="color:red; text-align:center;">Blad polaczenia z serwerem (node app.js).</td></tr>';
+            });
+    </script>
+
+</body>
+</html>

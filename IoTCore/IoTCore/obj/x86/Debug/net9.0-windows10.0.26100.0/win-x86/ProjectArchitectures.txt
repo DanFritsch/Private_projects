@@ -1,0 +1,1 @@
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\IoTCore\IoTCore\IoTCore.csproj;x86

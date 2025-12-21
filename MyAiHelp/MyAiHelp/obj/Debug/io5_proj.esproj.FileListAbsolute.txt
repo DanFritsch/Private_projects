@@ -1,0 +1,2 @@
+C:\Users\Kuba\Desktop\Education\College\Sem 5\IO\io5_proj\obj\Debug\io5_proj.esproj.CoreCompileInputs.cache
+C:\Users\Boss\source\repos\DanFritsch\Private_projects\MyAiHelp\MyAiHelp\obj\Debug\io5_proj.esproj.CoreCompileInputs.cache

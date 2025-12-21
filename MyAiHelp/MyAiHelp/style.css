@@ -1,0 +1,144 @@
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: Arial, sans-serif;
+	background-color: #003264;
+	color: white;
+	font-size: 16px;
+	overflow-x: hidden;
+	line-height: 1.5;
+}
+
+a {
+	color: cyan;
+	text-decoration: none;
+	transition: 0.2s;
+}
+
+	a:hover {
+		text-decoration: underline;
+		opacity: 0.85;
+	}
+
+button {
+	background-color: #125ca7;
+	color: white;
+	font-family: Arial, sans-serif;
+	border: 2px solid #003264;
+	border-radius: 10px;
+	font-size: 14px;
+	padding: 10px 14px;
+	cursor: pointer;
+	transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+}
+
+	button:hover {
+		background-color: #4e9eef;
+		color: #ffde99;
+		transform: translateY(-1px);
+		box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+	}
+
+	button:active {
+		transform: translateY(0);
+		box-shadow: none;
+	}
+
+#menu {
+	width: 100%;
+	height: 100px;
+	background-color: navy;
+	display: flex;
+	align-items: center;
+	padding: 0 30px;
+	box-shadow: 0 3px 8px rgba(0,0,0,0.5);
+	box-sizing: border-box;
+}
+
+#menu-title {
+	font-size: 24px;
+	font-weight: bold;
+	color: white;
+	margin-left: 20px;
+}
+
+#menu-buttons {
+	display: flex;
+	gap: 20px;
+}
+
+#menu-login {
+	margin-left: auto;
+	padding: 12px 28px;
+	font-size: 16px;
+	border-radius: 12px;
+}
+
+
+#content {
+	width: 90%;
+	max-width: 1200px;
+	min-height: 700px;
+	margin: 25px auto;
+	background-color: violet;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+}
+
+#searchForm {
+	background-color: #005f99;
+	padding: 25px;
+	border-radius: 15px;
+	box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+	margin-bottom: 25px;
+}
+
+	#searchForm input[type="checkbox"],
+	#searchForm input[type="number"] {
+		margin-right: 8px;
+		transform: scale(1.1);
+	}
+
+	#searchForm label {
+		margin-right: 35px;
+		margin-bottom: 15px;
+		display: inline-flex;
+		align-items: center;
+		cursor: pointer;
+		white-space: nowrap;
+	}
+
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	background-color: white;
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+	table thead {
+		background-color: #125ca7;
+		color: black;
+		font-size: 16px;
+	}
+
+	table th,
+	table td {
+		padding: 14px;
+		text-align: left;
+		border-bottom: 1px solid #ddd;
+	}
+
+	table tbody tr:nth-child(even) {
+		background-color: #f2f2f2;
+	}
+
+	table tbody tr:hover {
+		background-color: #ddebf7;
+		cursor: pointer;
+		transition: 0.2s;
+	}

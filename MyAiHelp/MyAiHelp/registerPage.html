@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Utwórz konto w MyAiHelp</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="loginStyle.css">
+</head>
+<body>
+
+    <div id="header">
+        Utwórz konto
+    </div>
+
+    <form id="registerSection" class="formSection" method="post">
+        <label for="newLogin">Nazwa użytkownika:</label>
+        <input class="textField" id="newLogin" name="newlogin" type="textarea"><br>
+        <label for="newEmail">Adres email:</label>
+        <input class="textField" id="newEmail" name="newEmail" type="textarea"><br>
+        <label for="newPassword1">Hasło:</label>
+        <input class="textField" id="newPassword1" name="newPassword1" type="password"><br>
+        <label for="newPassword2">Powtórz hasło:</label>
+        <input class="textField" id="newPassword2" name="newPassword2" type="password"><br><br>
+        <div id="errorMessage" style="color: red; background-color: #90B6ED; text-align:center ;width: 100%; border-radius: 20pt; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); "></div><br>
+        <input class="submitButtons" type="submit" value="Zarejestruj" onclick="">
+    </form>
+
+    <br><br>
+
+    <script>
+        document.getElementById('registerSection').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const data = {
+                newlogin: document.getElementById('newLogin').value,
+                newEmail: document.getElementById('newEmail').value,
+                newPassword1: document.getElementById('newPassword1').value,
+                newPassword2: document.getElementById('newPassword2').value
+            };
+
+            const response = await fetch('/register', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            });
+
+            const result = await response.json();
+
+            if (!result.success) {
+                document.getElementById('errorMessage').innerText = result.message;
+            } else {
+                window.location.href = '/loginPage.html';
+            }
+        });
+    </script>
+
+    <div id="footer">
+        <hr>
+        <a href="loginPage.html">Masz już konto? Kliknij tutaj, aby się zalogować.</a>
+        <hr>
+    </div>
+
+
+</body>
+</html>
