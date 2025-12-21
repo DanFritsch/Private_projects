@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Parent Page</title>
+</head>
+<body>
+
+<!-- Upper Iframe -->
+<iframe id="upperFrame" src="upper.html" frameborder="0" width="100%" height="200"></iframe>
+
+<!-- Lower Iframe (initially loads page1.html) -->
+<iframe id="lowerFrame" src="page1.html" frameborder="0" width="100%" height="400"></iframe>
+
+<!-- JavaScript function to change the lower iframe's source -->
+<script>
+    // This function will be called by buttons inside the upper iframe
+    function changeLowerFrameSrc(newSrc) {
+        document.getElementById('lowerFrame').src = newSrc;
+    }
+</script>
+
+</body>
+</html>

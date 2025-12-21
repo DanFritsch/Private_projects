@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "IoTCore": {
+      "commandName": "MsixPackage"
+    }
+  }
+}

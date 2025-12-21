@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmiwRaspberryPiTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92c33c2f4cbf758f21012a944a6c5462bb9a0a77")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86e0b22603d15958e0570c98a1c4610c734ecb90")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmiwRaspberryPiTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmiwRaspberryPiTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "I/uOCvTwQW4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\IoTCore\\IoTCore\\IoTCore.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\9.0.11\\microsoft.dotnet.ilcompiler.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.net.illink.tasks\\9.0.11\\microsoft.net.illink.tasks.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.windows.sdk.buildtools\\10.0.22621.3233\\microsoft.windows.sdk.buildtools.10.0.22621.3233.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.windows.sdk.buildtools.msix\\1.3.20250314.1\\microsoft.windows.sdk.buildtools.msix.1.3.20250314.1.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\runtime.win-arm64.microsoft.dotnet.ilcompiler\\9.0.11\\runtime.win-arm64.microsoft.dotnet.ilcompiler.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\9.0.11\\runtime.win-x64.microsoft.dotnet.ilcompiler.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\runtime.win-x86.microsoft.dotnet.ilcompiler\\9.0.11\\runtime.win-x86.microsoft.dotnet.ilcompiler.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\9.0.11\\microsoft.netcore.app.runtime.win-x86.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.26100.57\\microsoft.windows.sdk.net.ref.10.0.26100.57.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\9.0.11\\microsoft.aspnetcore.app.runtime.win-x86.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\9.0.11\\runtime.win-x64.microsoft.dotnet.ilcompiler.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.netcore.app.runtime.win-arm64\\9.0.11\\microsoft.netcore.app.runtime.win-arm64.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\9.0.11\\microsoft.aspnetcore.app.runtime.win-x64.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-arm64\\9.0.11\\microsoft.windowsdesktop.app.runtime.win-arm64.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\9.0.11\\microsoft.windowsdesktop.app.runtime.win-x64.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-arm64\\9.0.11\\microsoft.aspnetcore.app.runtime.win-arm64.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\9.0.11\\microsoft.netcore.app.runtime.win-x64.9.0.11.nupkg.sha512",
+    "C:\\Users\\Boss\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\9.0.11\\microsoft.windowsdesktop.app.runtime.win-x86.9.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
