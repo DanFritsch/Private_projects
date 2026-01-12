@@ -19,8 +19,15 @@ namespace Przenikanie_obrazów
         private Bitmap top, bottom, result;
         private double opacity = 0.5;
 
-        [DllImport("Przenikanie.dll")]
-        private static extern void SetPixelsAsm(IntPtr scan0, int begin, int end);
+        [DllImport("Przenikanie.dll", CallingConvention = CallingConvention.Cdecl)]
+        private static extern void SetPixelsAsm(
+            IntPtr res,
+            IntPtr top,
+            int beginRow,
+            int endRow,
+            int stride,
+            double ratio);
+
 
         [DllImport("PrzenikanieCpp.dll", CallingConvention = CallingConvention.Cdecl)]
         private static extern void SetPixelsCpp(IntPtr res,IntPtr top, int begin, int end, int stride, double ratio);
@@ -102,7 +109,7 @@ namespace Przenikanie_obrazów
 
                 if (useAsm)
                 {
-                    SetPixelsAsm(scan0Res, begin, end);
+                    SetPixelsAsm(scan0Res,scan0Top,firstRow,lastRow,stride,opacity);
                 }
                 else
                 {
