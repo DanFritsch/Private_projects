@@ -9,7 +9,6 @@ void SetPixelsCpp(uint8_t* res, uint8_t* top, int begin, int end, int stride, do
 {
     double inv = 1.0 - ratio;
 
-    // convert byte offsets to row indices
     int startRow = begin / stride;
     int endRow = end / stride;
 
@@ -34,6 +33,3 @@ void SetPixelsCpp(uint8_t* res, uint8_t* top, int begin, int end, int stride, do
         }
     }
 }
-
-
-
