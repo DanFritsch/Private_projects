@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{1705084F-2242-47ED-8CB6-5A20A935C0E4}|Przenikanie\\Przenikanie.vcxproj|solutionrelative:Przenikanie\\Przenikanie.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20DB9EFD-1894-4DDF-8C30-60C40E886C3B}|Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj|c:\\users\\dfrit\\source\\repos\\danfritsch\\private_projects\\przenikanie obraz\u00F3w\\przenikanie obraz\u00F3w\\imageeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{20DB9EFD-1894-4DDF-8C30-60C40E886C3B}|Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj|solutionrelative:przenikanie obraz\u00F3w\\imageeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{20DB9EFD-1894-4DDF-8C30-60C40E886C3B}|Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj|c:\\users\\dfrit\\source\\repos\\danfritsch\\private_projects\\przenikanie obraz\u00F3w\\przenikanie obraz\u00F3w\\przenikanie obraz\u00F3w.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{20DB9EFD-1894-4DDF-8C30-60C40E886C3B}|Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj|solutionrelative:przenikanie obraz\u00F3w\\przenikanie obraz\u00F3w.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DB9EFD-1894-4DDF-8C30-60C40E886C3B}|Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj|c:\\users\\dfrit\\source\\repos\\danfritsch\\private_projects\\przenikanie obraz\u00F3w\\przenikanie obraz\u00F3w\\imageeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20DB9EFD-1894-4DDF-8C30-60C40E886C3B}|Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj|solutionrelative:przenikanie obraz\u00F3w\\imageeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1705084F-2242-47ED-8CB6-5A20A935C0E4}|Przenikanie\\Przenikanie.vcxproj|C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obraz\u00F3w\\Przenikanie\\Przenikanie.def||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -54,15 +54,14 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Przenikanie obraz\u00F3w",
               "DocumentMoniker": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj",
               "RelativeDocumentMoniker": "Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj",
               "ToolTip": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj",
               "RelativeToolTip": "Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-25T10:30:19.459Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-25T10:30:19.459Z"
             },
             {
               "$type": "Document",
@@ -74,8 +73,7 @@
               "RelativeToolTip": "Przenikanie\\Przenikanie.def",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001913|",
-              "WhenOpened": "2025-11-25T08:02:44.783Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-25T08:02:44.783Z"
             },
             {
               "$type": "Document",
@@ -92,7 +90,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ImageEditor.cs",
               "DocumentMoniker": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obraz\u00F3w\\Przenikanie obraz\u00F3w\\ImageEditor.cs",
               "RelativeDocumentMoniker": "Przenikanie obraz\u00F3w\\ImageEditor.cs",
@@ -100,8 +98,7 @@
               "RelativeToolTip": "Przenikanie obraz\u00F3w\\ImageEditor.cs",
               "ViewState": "AgIAAEQAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T08:36:57.308Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T08:36:57.308Z"
             },
             {
               "$type": "Document",
@@ -109,9 +106,9 @@
               "Title": "Przenikanie.asm",
               "DocumentMoniker": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obraz\u00F3w\\Przenikanie\\Przenikanie.asm",
               "RelativeDocumentMoniker": "Przenikanie\\Przenikanie.asm",
-              "ToolTip": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obraz\u00F3w\\Przenikanie\\Przenikanie.asm*",
-              "RelativeToolTip": "Przenikanie\\Przenikanie.asm*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\dfrit\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obraz\u00F3w\\Przenikanie\\Przenikanie.asm",
+              "RelativeToolTip": "Przenikanie\\Przenikanie.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-11-25T00:37:19.776Z",
               "EditorCaption": ""
