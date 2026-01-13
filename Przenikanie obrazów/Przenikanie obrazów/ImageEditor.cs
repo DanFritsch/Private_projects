@@ -20,10 +20,12 @@ namespace Przenikanie_obrazów
         private double opacity = 0.5;
 
         [DllImport("Przenikanie.dll")]
-        private static extern void SetPixelsAsm(IntPtr scan0, int begin, int end);
+        private static extern void SetPixelsAsm(IntPtr scan0, int begin, int end, IntPtr top);
+
 
         [DllImport("PrzenikanieCpp.dll", CallingConvention = CallingConvention.Cdecl)]
-        private static extern void SetPixelsCpp(IntPtr res,IntPtr top, int begin, int end, int stride, double ratio);
+        private static extern void SetPixelsCpp(IntPtr res, IntPtr top, int begin, int end, int stride, double ratio);
+
 
         public void loadTop(string imagePath)
         {
@@ -89,6 +91,17 @@ namespace Przenikanie_obrazów
 
             var sw = Stopwatch.StartNew();
 
+            unsafe
+            {
+                byte* p = (byte*)resData.Scan0;
+                p[0] = 0;   // B
+                p[1] = 0;   // G
+                p[2] = 255; // R
+                p[3] = 255; // A
+            }
+
+
+
             Parallel.For(0, threadCount, i =>
             {
                 int rowsForThisThread = baseRows + (i < extra ? 1 : 0);
@@ -102,7 +115,7 @@ namespace Przenikanie_obrazów
 
                 if (useAsm)
                 {
-                    SetPixelsAsm(scan0Res, begin, end);
+                    SetPixelsAsm(scan0Res, begin, end, scan0Top);
                 }
                 else
                 {
@@ -115,6 +128,8 @@ namespace Przenikanie_obrazów
 
             top.UnlockBits(topData);
             result.UnlockBits(resData);
+
+            result.Save("debug_result.png", ImageFormat.Png);
 
             return sw.ElapsedMilliseconds;
         }
