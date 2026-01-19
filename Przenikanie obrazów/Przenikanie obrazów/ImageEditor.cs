@@ -19,12 +19,13 @@ namespace Przenikanie_obrazów
         private Bitmap top, bottom, result;
         private double opacity = 0.5;
 
-        [DllImport("Przenikanie.dll")]
-        private static extern void SetPixelsAsm(IntPtr scan0, int begin, int end, IntPtr top);
+        [DllImport("C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obrazów\\x64\\Debug\\Przenikanie.dll")]
+        //[DllImport("Przenikanie.dll")]
+        private static extern void SetPixelsAsm(IntPtr res, IntPtr top, int begin, int end, double ratio, int stride);
 
 
         [DllImport("PrzenikanieCpp.dll", CallingConvention = CallingConvention.Cdecl)]
-        private static extern void SetPixelsCpp(IntPtr res, IntPtr top, int begin, int end, int stride, double ratio);
+        private static extern void SetPixelsCpp(IntPtr res, IntPtr top, int begin, int end, double ratio, int stride);
 
 
         public void loadTop(string imagePath)
@@ -79,7 +80,7 @@ namespace Przenikanie_obrazów
             Rectangle rect = new Rectangle(0, 0, result.Width, result.Height);
 
             var resData = result.LockBits(rect, ImageLockMode.ReadWrite, result.PixelFormat);
-            var topData = top.LockBits(rect, ImageLockMode.ReadOnly, top.PixelFormat);
+            var topData = top.LockBits(rect, ImageLockMode.ReadWrite, top.PixelFormat);
 
             IntPtr scan0Res = resData.Scan0;
             IntPtr scan0Top = topData.Scan0;
@@ -90,17 +91,6 @@ namespace Przenikanie_obrazów
 
 
             var sw = Stopwatch.StartNew();
-
-            unsafe
-            {
-                byte* p = (byte*)resData.Scan0;
-                p[0] = 0;   // B
-                p[1] = 0;   // G
-                p[2] = 255; // R
-                p[3] = 255; // A
-            }
-
-
 
             Parallel.For(0, threadCount, i =>
             {
@@ -115,12 +105,11 @@ namespace Przenikanie_obrazów
 
                 if (useAsm)
                 {
-                    SetPixelsAsm(scan0Res, begin, end, scan0Top);
+                    SetPixelsAsm(scan0Res, scan0Top, begin, end, opacity, stride);
                 }
                 else
                 {
-                    SetPixelsCpp(scan0Res, scan0Top, begin, end, stride, opacity);
-
+                    SetPixelsCpp(scan0Res, scan0Top, begin, end, opacity, stride);
                 }
             });
 

@@ -28,7 +28,7 @@
 
   <ItemGroup>
     <None Update="Przenikanie.dll">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
   </ItemGroup>
 
