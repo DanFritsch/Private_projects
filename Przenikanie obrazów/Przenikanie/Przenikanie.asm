@@ -13,12 +13,12 @@ ROW_LOOP:
 	cmp r9, r8          ; end of loop?
 	jge DONE
 
-	cmp byte ptr [rcx + 3], 155
+	cmp byte ptr [rcx + 2], 155
 	jg MORE
-	add byte ptr [rcx + 3], 100
+	add byte ptr [rcx + 2], 100
 	jmp BIT_CHANGED
 	MORE:
-	mov byte ptr [rcx + 3], 255
+	mov byte ptr [rcx + 2], 255
 	BIT_CHANGED:
 
 	add rcx, 4          ; next pixel
