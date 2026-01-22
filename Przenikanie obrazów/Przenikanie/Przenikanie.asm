@@ -1,46 +1,56 @@
 .data
-one REAL8 1.0
+one REAL4 1.0
 
 .code
 SetPixelsAsm PROC
-; rcx = res pointer
-; rdx = top pointer
-; r8  = begin (byte offset)
-; r9  = end   (byte offset)
-; xmm0 = ratio
+; rcx = res
+; rdx = top
+; r8  = begin
+; r9  = end
+; xmm0 = ratio (double)
 
-    movsd xmm1, qword ptr [one]   ; xmm1 = 1.0
-    subsd xmm1, xmm0              ; xmm1 = 1.0 - ratio
+    cvtsd2ss xmm0, xmm0     ; convert ratio to float
+    shufps xmm0, xmm0, 0    ; fill xmm0 with four float ratio values
 
-    add rcx, r8        ; res = res + begin
-    add rdx, r8        ; top = top + begin
+    movss xmm1, [one]       ; xmm1(bottom value) = 1
+    shufps xmm1, xmm1, 0    ; xmm1 = 1
+    subps xmm1, xmm0        ; xmm1 = 1 - ratio
+
+    add rcx, r8             ;add begin offset
+    add rdx, r8             
 
 ROW_LOOP:
-    cmp r8, r9
-    jge DONE
+    cmp r8, r9               ; compare current offset with end offset
+    jge DONE                 ; exit loop if all bytes processed
 
-    xor r10d, r10d      ; channel index = 0
+    movd xmm2, dword ptr [rcx] ; load result pixel into xmm2
+    movd xmm3, dword ptr [rdx] ; load top pixel into xmm3
 
-CHANNEL_LOOP:
-    movzx eax, byte ptr [rcx + r10]   ; load res[channel]
-    cvtsi2sd xmm2, eax      ;convert to double
-    mulsd xmm2, xmm1        ;multiply by ratio inverse
+    punpcklbw xmm2, xmm7     ; expand 8-bit channels to 16-bit
+    punpcklbw xmm3, xmm7
 
-    movzx eax, byte ptr [rdx + r10]   ; load top[channel]
-    cvtsi2sd xmm3, eax      ;convert to double
-    mulsd xmm3, xmm0        ;multiply by ratio
+    punpcklwd xmm2, xmm7     ; expand 16-bit values to 32-bit
+    punpcklwd xmm3, xmm7
 
-    addsd xmm2, xmm3        ;sum values
-    cvttsd2si eax, xmm2     ;convetrt to integer
-    mov byte ptr [rcx + r10], al    ;store in res
+    cvtdq2ps xmm2, xmm2      ; convert result pixel channels to float
+    cvtdq2ps xmm3, xmm3      ; convert top pixel channels to float
 
-    inc r10d                ;next channel
-    cmp r10d, 4             ;check if end of pixel
-    jl CHANNEL_LOOP
+    mulps xmm2, xmm1         ; result * (1 - ratio)
+    mulps xmm3, xmm0         ; top * ratio
+    addps xmm2, xmm3         ; add 
 
-    add rcx, 4          ; next pixel
-    add rdx, 4
-    add r8, 4
+    cvtps2dq xmm2, xmm2      ; convert float values to 32-bit integers
+
+    packusdw xmm2, xmm2      ; pack 32-bit integers into 16-bit
+    packuswb xmm2, xmm2      ; pack 16-bit integers into 8-bit
+
+    
+    movd dword ptr [rcx], xmm2  ; store blended pixel in result
+
+    ; advance to next pixel
+    add rcx, 4               ; move to next result pixel
+    add rdx, 4               ; move to next top pixel
+    add r8, 4                ; increment counter
     jmp ROW_LOOP
 
 DONE:

@@ -1,9 +1,1 @@
-﻿  pch.cpp
-  dllmain.cpp
-  PrzenikanieCpp.cpp
-     Creating library C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\x64\Release\PrzenikanieCpp.lib and object C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\x64\Release\PrzenikanieCpp.exp
-  Generating code
-  Previous IPDB not found, fall back to full compilation.
-  All 2 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
-  Finished generating code
-  PrzenikanieCpp.vcxproj -> C:\Users\Boss\source\repos\DanFritsch\Private_projects\Przenikanie obrazów\x64\Release\PrzenikanieCpp.dll
+﻿

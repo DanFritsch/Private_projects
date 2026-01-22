@@ -19,13 +19,13 @@ namespace Przenikanie_obrazów
         private Bitmap top, bottom, result;
         private double opacity = 0.5;
 
-        //[DllImport("C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obrazów\\x64\\Debug\\Przenikanie.dll")]
-        [DllImport("Przenikanie.dll")]
-        private static extern void SetPixelsAsm(IntPtr res, IntPtr top, int begin, int end, double ratio, int stride);
+        [DllImport("C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obrazów\\x64\\Debug\\Przenikanie.dll")]
+        //[DllImport("Przenikanie.dll")]
+        private static extern void SetPixelsAsm(IntPtr res, IntPtr top, int begin, int end, double ratio);
 
 
         [DllImport("PrzenikanieCpp.dll", CallingConvention = CallingConvention.Cdecl)]
-        private static extern void SetPixelsCpp(IntPtr res, IntPtr top, int begin, int end, double ratio, int stride);
+        private static extern void SetPixelsCpp(IntPtr res, IntPtr top, int begin, int end, double ratio);
 
 
         public void loadTop(string imagePath)
@@ -105,11 +105,11 @@ namespace Przenikanie_obrazów
 
                 if (useAsm)
                 {
-                    SetPixelsAsm(scan0Res, scan0Top, begin, end, opacity, stride);
+                    SetPixelsAsm(scan0Res, scan0Top, begin, end, opacity);
                 }
                 else
                 {
-                    SetPixelsCpp(scan0Res, scan0Top, begin, end, opacity, stride);
+                    SetPixelsCpp(scan0Res, scan0Top, begin, end, opacity);
                 }
             });
 

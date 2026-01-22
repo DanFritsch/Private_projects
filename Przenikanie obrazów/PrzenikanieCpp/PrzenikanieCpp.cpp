@@ -5,31 +5,42 @@
 #include <cstdint>
 
 extern "C" __declspec(dllexport)
-void SetPixelsCpp(uint8_t* res, uint8_t* top, int begin, int end, double ratio, int stride)
+void SetPixelsCpp(
+    uint8_t* res,
+    uint8_t* top,
+    int begin,
+    int end,
+    double ratio
+)
 {
-    double inv = 1.0 - ratio;
+    float r = (float)ratio;
+    float inv = 1.0f - r;
 
-    int startRow = begin / stride;
-    int endRow = end / stride;
+    // Advance pointers by begin offset
+    uint8_t* rPtr = res + begin;
+    uint8_t* tPtr = top + begin;
 
-    for (int row = startRow; row < endRow; row++)
+    int offset = begin;
+
+    while (offset < end)
     {
-        uint8_t* rRow = res + row * stride;
-        uint8_t* tRow = top + row * stride;
-
-        for (int p = 0; p < stride; p += 4)
+        // Process BGRA
+        for (int c = 0; c < 4; c++)
         {
-            uint8_t* r = rRow + p;
-            uint8_t* t = tRow + p;
+            float rf = (float)rPtr[c];
+            float tf = (float)tPtr[c];
 
-            for (int c = 0; c < 4; c++)
-            {
-                double v = r[c] * inv + t[c] * ratio;
-                int iv = (int)(v + 0.5);
-                if (iv > 255) iv = 255;
-                if (iv < 0) iv = 0;
-                r[c] = (uint8_t)iv;
-            }
+            float blended = rf * inv + tf * r;
+
+            int iv = (int)blended;
+            if (iv < 0) iv = 0;
+            if (iv > 255) iv = 255;
+
+            rPtr[c] = (uint8_t)iv;
         }
+
+        rPtr += 4;
+        tPtr += 4;
+        offset += 4;
     }
 }
