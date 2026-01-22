@@ -19,8 +19,8 @@ namespace Przenikanie_obrazów
         private Bitmap top, bottom, result;
         private double opacity = 0.5;
 
-        [DllImport("C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obrazów\\x64\\Debug\\Przenikanie.dll")]
-        //[DllImport("Przenikanie.dll")]
+        //[DllImport("C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\Przenikanie obrazów\\x64\\Debug\\Przenikanie.dll")]
+        [DllImport("Przenikanie.dll")]
         private static extern void SetPixelsAsm(IntPtr res, IntPtr top, int begin, int end, double ratio, int stride);
 
 
