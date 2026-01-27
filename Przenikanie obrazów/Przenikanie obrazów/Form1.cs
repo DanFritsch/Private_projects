@@ -73,7 +73,7 @@ namespace Przenikanie_obrazów
             long time;
             double opacity = (Double)OpacitySlider.Value / 100;
             if (AsmSelector.SelectedItem == "Używaj Asm")
-                time = editor.multiThreadEdit(true, opacity);
+                time = editor.multiThreadEdit(true, opacity, (int)ThreadCounter.Value);
             else
                 time = editor.multiThreadEdit(false, opacity);
             updateDisplay();
@@ -99,5 +99,6 @@ namespace Przenikanie_obrazów
         {
             OpacityLabel.Text = "Opacity: " + OpacitySlider.Value.ToString() + "%";
         }
+
     }
 }

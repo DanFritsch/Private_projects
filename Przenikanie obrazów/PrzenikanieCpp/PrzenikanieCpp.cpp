@@ -16,7 +16,6 @@ void SetPixelsCpp(
     float r = (float)ratio;
     float inv = 1.0f - r;
 
-    // Advance pointers by begin offset
     uint8_t* rPtr = res + begin;
     uint8_t* tPtr = top + begin;
 
@@ -24,7 +23,6 @@ void SetPixelsCpp(
 
     while (offset < end)
     {
-        // Process BGRA
         for (int c = 0; c < 4; c++)
         {
             float rf = (float)rPtr[c];

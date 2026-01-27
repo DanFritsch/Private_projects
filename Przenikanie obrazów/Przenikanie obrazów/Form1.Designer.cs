@@ -38,10 +38,13 @@
             BottomLayerImage = new PictureBox();
             OpacitySlider = new TrackBar();
             OpacityLabel = new Label();
+            ThreadCounter = new NumericUpDown();
+            ThreadLabel = new Label();
             ((System.ComponentModel.ISupportInitialize)InputDisplay).BeginInit();
             ((System.ComponentModel.ISupportInitialize)TopLayerImage).BeginInit();
             ((System.ComponentModel.ISupportInitialize)BottomLayerImage).BeginInit();
             ((System.ComponentModel.ISupportInitialize)OpacitySlider).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)ThreadCounter).BeginInit();
             SuspendLayout();
             // 
             // ChooseTop
@@ -151,11 +154,29 @@
             OpacityLabel.TabIndex = 9;
             OpacityLabel.Text = "Opacity: 50%";
             // 
+            // ThreadCounter
+            // 
+            ThreadCounter.Location = new Point(12, 275);
+            ThreadCounter.Name = "ThreadCounter";
+            ThreadCounter.Size = new Size(59, 23);
+            ThreadCounter.TabIndex = 10;
+            // 
+            // ThreadLabel
+            // 
+            ThreadLabel.AutoSize = true;
+            ThreadLabel.Location = new Point(12, 257);
+            ThreadLabel.Name = "ThreadLabel";
+            ThreadLabel.Size = new Size(159, 15);
+            ThreadLabel.TabIndex = 11;
+            ThreadLabel.Text = "Number of threads (0 - auto)";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1202, 479);
+            Controls.Add(ThreadLabel);
+            Controls.Add(ThreadCounter);
             Controls.Add(OpacityLabel);
             Controls.Add(OpacitySlider);
             Controls.Add(BottomLayerImage);
@@ -172,6 +193,7 @@
             ((System.ComponentModel.ISupportInitialize)TopLayerImage).EndInit();
             ((System.ComponentModel.ISupportInitialize)BottomLayerImage).EndInit();
             ((System.ComponentModel.ISupportInitialize)OpacitySlider).EndInit();
+            ((System.ComponentModel.ISupportInitialize)ThreadCounter).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -188,5 +210,7 @@
         private PictureBox BottomLayerImage;
         private TrackBar OpacitySlider;
         private Label OpacityLabel;
+        private NumericUpDown ThreadCounter;
+        private Label ThreadLabel;
     }
 }
