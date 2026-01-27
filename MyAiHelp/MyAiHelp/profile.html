@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mój Profil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu" style="width:100%;height:40pt; background-color:navy"></div>
+    <script src="generateMenu.js"></script>
+
+    <div id="content" style="width:100%;height:500pt; background-color:#31475D; color: white; padding: 20px;">
+        <h1>Mój Profil</h1>
+        <hr>
+        <div style="font-size: 18px; margin-top: 20px;">
+            <p><strong>Nazwa użytkownika:</strong> <span id="profile-username">Ładowanie...</span></p>
+            <p><strong>Adres E-mail:</strong> <span id="profile-email">Ładowanie...</span></p>
+            <p><strong>Rola:</strong> <span id="profile-role">Ładowanie...</span></p>
+        </div>
+        <div id="additionalData" style="font-size: 18px; margin-top: 20px;">
+            <p><strong>Adres:</strong> <span id="profile-address">Ładowanie...</span></p>
+            <p><strong>Kod pocztowy:</strong> <span id="profile-postcode">Ładowanie...</span></p>
+            <p><strong>Numer telefonu:</strong> <span id="profile-phone">Ładowanie...</span></p>
+        </div>
+    </div>
+
+
+    <script>
+        const tableBody = document.getElementById('myPosts');
+        const fullTable = document.getElementById('contentProviderData');
+
+        function renderTable(data) {
+            tableBody.innerHTML = '';
+
+            if (!data || data.length === 0) {
+                tableBody.innerHTML =
+                    '<tr><td colspan="4" style="text-align:center;">Brak danych w bazie.</td></tr>';
+                return;
+            }
+
+            data.forEach(item => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                <td style="font-weight:bold;">${item.model_name}</td>
+                <td>${item.user_id || 'Brak danych'}</td>
+                <td>${item.input_types || 'Brak danych'}</td>
+                <td>${item.output_types || 'Brak danych'}</td>
+                <td>${item.price ? item.price + ' zł' : 'Darmowe / Brak ceny'}</td>
+            `;
+                tableBody.appendChild(row);
+            });
+        }
+
+        fetch('/api/user')
+            .then(res => res.json())
+            .then(user => {
+                if (!user.loggedIn) {
+                    window.location.href = 'loginPage.html';
+                    return;
+                }
+
+                document.getElementById('profile-username').innerText = user.username;
+                document.getElementById('profile-email').innerText = user.email;
+                document.getElementById('profile-role').innerText = user.role;
+
+                if (user.role === 'Dostawca Zawartości' || user.role === 'Administrator' || user.role === 'Moderator') {
+                    additionalData.style.display = 'block';
+
+                    fetch('/api/extended')
+                        .then(res => res.json())
+                        .then(extra => {
+                            const { adress, postcode, phone_number } = extra;
+
+                            if (adress === undefined || postcode === undefined || phone_number === undefined) {
+                                additionalData.style.display = 'none';
+                                return;
+                            }
+
+                            document.getElementById('profile-address').innerText = adress;
+                            document.getElementById('profile-postcode').innerText = postcode;
+                            document.getElementById('profile-phone').innerText = phone_number;
+
+                            additionalData.style.display = 'block';
+                        })
+                        .catch(err => {
+                            additionalData.style.display = 'none';
+                            console.error('Błąd pobierania dodatkowych danych:', err);
+                        });
+
+                } else {
+                    additionalData.style.display = 'none';
+                }
+            })
+            .catch(err => console.error(err));
+    </script>
+
+
+</body>
+</html>

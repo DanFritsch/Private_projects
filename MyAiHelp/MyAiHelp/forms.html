@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zgłaszanie Serwisu / Wnioski</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .form-container {
+            background-color: rgba(0, 0, 0, 0.25);
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 450px;
+            margin: 0 auto 30px auto;
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        input[type="text"],
+        input[type="number"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: none;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+            color: white;
+            font-size: 14px;
+            text-shadow: 1px 1px 2px black;
+        }
+
+        .provider-section {
+            display: none;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            border-left: 3px solid #125ca7;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        button {
+            width: 100%;
+            font-size: 15px;
+            padding: 10px;
+            margin-top: 5px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 20px;
+            text-shadow: 2px 2px 4px black;
+            border-bottom: 2px solid #125ca7;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 16px;
+            margin-top: 0;
+            margin-bottom: 5px;
+            color: #4e9eef;
+        }
+
+        p {
+            font-size: 13px;
+            margin: 0 0 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="menu" style="width:100%;height:40pt; background-color:navy">Menu<br></div>
+    <script src="generateMenu.js"></script>
+
+    <div id="content" style="width:100%; min-height:600pt; background-color:#31475D; color: white; padding: 20px;">
+
+        <div class="form-container">
+            <h2>Zgłoś Nowy Serwis AI</h2>
+            <form id="addServiceForm">
+                <label>Nazwa serwisu:</label>
+                <input type="text" name="model_name" placeholder="np. ChatGPT 5" required>
+
+                <label>Adres URL:</label>
+                <input type="text" name="url" placeholder="https://..." required>
+
+                <label>Opis:</label>
+                <textarea name="description" rows="3" placeholder="Krótki opis..." required></textarea>
+
+                <div id="newProviderFields" class="provider-section">
+                    <h3>Dostawca Zawartości</h3>
+                    <p style="color:#ddd;">Pierwsze zgłoszenie wymaga dodatkowych danych.</p>
+
+                    <label>Firma / Imię i Nazwisko:</label>
+                    <input type="text" name="company_name" class="prov-input">
+
+                    <label>Numer Konta:</label>
+                    <input type="text" name="account_number" class="prov-input">
+
+                    <label>Adres:</label>
+                    <input type="text" name="address" class="prov-input">
+
+                    <label>Kod Pocztowy:</label>
+                    <input type="text" name="postcode" class="prov-input">
+
+                    <label>Telefon:</label>
+                    <input type="number" name="phone" class="prov-input">
+                </div>
+
+                <button type="submit">Wyślij Zgłoszenie</button>
+            </form>
+        </div>
+
+        <div class="form-container">
+            <h2>Zostań Moderatorem</h2>
+            <form id="modForm">
+                <label>Dlaczego Ty?</label>
+                <textarea name="description" rows="3" required></textarea>
+
+                <label>Telefon:</label>
+                <input type="number" name="phone" required>
+
+                <label>Adres:</label>
+                <input type="text" name="address" required>
+
+                <label>Kod Pocztowy:</label>
+                <input type="text" name="postcode" required>
+
+                <button type="submit" style="background-color: #ffc107; color: black; border: 1px solid #e0a800;">Wyślij Wniosek</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script>
+        fetch('/api/user').then(r => r.json()).then(user => {
+            if (user.loggedIn && user.role === 'Użytkownik') {
+                const s = document.getElementById('newProviderFields');
+                s.style.display = 'block';
+                s.querySelectorAll('.prov-input').forEach(i => i.required = true);
+            }
+        });
+
+        document.getElementById('addServiceForm').onsubmit = async (e) => {
+            e.preventDefault();
+            const data = Object.fromEntries(new FormData(e.target));
+
+            try {
+                const res = await fetch('/api/models/add', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                const j = await res.json();
+                alert(j.message || j.error);
+                if (j.success) e.target.reset();
+            } catch (err) {
+                alert("Błąd połączenia z serwerem");
+            }
+        };
+
+        document.getElementById('modForm').onsubmit = async (e) => {
+            e.preventDefault();
+            const data = Object.fromEntries(new FormData(e.target));
+
+            try {
+                const res = await fetch('/api/promotion/moderator', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                const j = await res.json();
+                alert(j.message || j.error);
+                if (j.success) e.target.reset();
+            } catch (err) {
+                alert("Błąd połączenia z serwerem");
+            }
+        };
+    </script>
+</body>
+</html>

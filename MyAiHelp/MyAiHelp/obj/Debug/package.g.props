@@ -11,5 +11,8 @@
     <PackageJsonLicense Condition="$(PackageJsonLicense) == ''">ISC</PackageJsonLicense>
     <PackageJsonType Condition="$(PackageJsonType) == ''">commonjs</PackageJsonType>
     <PackageJsonDevdependenciesEslint Condition="$(PackageJsonDevdependenciesEslint) == ''">^9.39.2</PackageJsonDevdependenciesEslint>
+    <PackageJsonDependenciesExpress Condition="$(PackageJsonDependenciesExpress) == ''">^5.2.1</PackageJsonDependenciesExpress>
+    <PackageJsonDependenciesExpressSession Condition="$(PackageJsonDependenciesExpressSession) == ''">^1.18.2</PackageJsonDependenciesExpressSession>
+    <PackageJsonDependenciesMysql Condition="$(PackageJsonDependenciesMysql) == ''">^2.18.1</PackageJsonDependenciesMysql>
   </PropertyGroup>
 </Project>

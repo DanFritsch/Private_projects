@@ -1,22 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\MyAiHelp\\MyAiHelp\\",
+  "WorkspaceRootPath": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\myaihelp\\myaihelp\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|solutionrelative:style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|c:\\users\\szymon konarski\\desktop\\myaihelp2\\myaihelp\\modelview.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|solutionrelative:modelview.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\myaihelp\\myaihelp\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|solutionrelative:index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\myaihelp\\myaihelp\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "AbsoluteMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|c:\\users\\szymon konarski\\desktop\\myaihelp2\\myaihelp\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|solutionrelative:app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|c:\\users\\boss\\source\\repos\\danfritsch\\private_projects\\myaihelp\\myaihelp\\fetch.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|solutionrelative:fetch.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|c:\\users\\szymon konarski\\desktop\\myaihelp2\\myaihelp\\options.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|solutionrelative:options.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|c:\\users\\szymon konarski\\desktop\\myaihelp2\\myaihelp\\forms.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|solutionrelative:forms.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|c:\\users\\szymon konarski\\desktop\\myaihelp2\\myaihelp\\userappeal.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{685D8339-D620-CD9F-7F3E-6B3E3C1EFEB8}|io5_proj.esproj|solutionrelative:userappeal.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -25,68 +29,73 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 161,
-          "SelectedChildIndex": 2,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "app.js",
-              "DocumentMoniker": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\MyAiHelp\\MyAiHelp\\app.js",
-              "RelativeDocumentMoniker": "app.js",
-              "ToolTip": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\MyAiHelp\\MyAiHelp\\app.js",
-              "RelativeToolTip": "app.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-12-01T17:46:45.757Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "style.css",
-              "DocumentMoniker": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\MyAiHelp\\MyAiHelp\\style.css",
-              "RelativeDocumentMoniker": "style.css",
-              "ToolTip": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\MyAiHelp\\MyAiHelp\\style.css",
-              "RelativeToolTip": "style.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-01T19:24:20.531Z",
-              "EditorCaption": ""
-            }
-          ]
-        },
-        {
-          "DockedWidth": 147,
+          "DockedWidth": 184,
           "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "index.html",
-              "DocumentMoniker": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\MyAiHelp\\MyAiHelp\\index.html",
-              "RelativeDocumentMoniker": "index.html",
-              "ToolTip": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\MyAiHelp\\MyAiHelp\\index.html",
-              "RelativeToolTip": "index.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "modelView.html",
+              "DocumentMoniker": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\modelView.html",
+              "RelativeDocumentMoniker": "modelView.html",
+              "ToolTip": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\modelView.html",
+              "RelativeToolTip": "modelView.html",
+              "ViewState": "AgIAADwAAAAAAAAAAAAiwF0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-12-01T18:07:11.145Z",
+              "WhenOpened": "2026-01-27T12:32:33.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "app.js",
+              "DocumentMoniker": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\app.js",
+              "RelativeDocumentMoniker": "app.js",
+              "ToolTip": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\app.js",
+              "RelativeToolTip": "app.js",
+              "ViewState": "AgIAABECAAAAAAAAAAAcwBoCAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-10T19:05:40.66Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "fetch.js",
-              "DocumentMoniker": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\MyAiHelp\\MyAiHelp\\fetch.js",
-              "RelativeDocumentMoniker": "fetch.js",
-              "ToolTip": "C:\\Users\\Boss\\source\\repos\\DanFritsch\\Private_projects\\MyAiHelp\\MyAiHelp\\fetch.js",
-              "RelativeToolTip": "fetch.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-12-01T19:21:09.773Z"
+              "Title": "forms.html",
+              "DocumentMoniker": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\forms.html",
+              "RelativeDocumentMoniker": "forms.html",
+              "ToolTip": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\forms.html",
+              "RelativeToolTip": "forms.html",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-27T12:09:48.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "options.html",
+              "DocumentMoniker": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\options.html",
+              "RelativeDocumentMoniker": "options.html",
+              "ToolTip": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\options.html",
+              "RelativeToolTip": "options.html",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAcwNEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-27T12:03:21.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "userAppeal.html",
+              "DocumentMoniker": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\userAppeal.html",
+              "RelativeDocumentMoniker": "userAppeal.html",
+              "ToolTip": "C:\\Users\\Szymon Konarski\\Desktop\\MyAIHelp2\\MyAIHelp\\userAppeal.html",
+              "RelativeToolTip": "userAppeal.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-26T21:37:25.135Z",
+              "EditorCaption": ""
             }
           ]
         }

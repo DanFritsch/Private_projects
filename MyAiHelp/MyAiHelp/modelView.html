@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Szczegóły Modelu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu" style="width:100%;height:40pt; background-color:navy">Menu<br></div>
+    <script src="generateMenu.js"></script>
+
+    <div id="content" style="width:100%;height:500pt; background-color:#31475D; color: white; padding: 20px;">
+        <h1> <span id="model-name">Ładowanie...</span></h1>
+        <p> <span id="model-desc">Ładowanie...</span></p>
+
+        <div id="access-section" style="margin: 20px 0; padding: 20px; background: rgba(0,0,0,0.2); border-radius: 10px; border: 1px solid rgba(255,255,255,0.1);">
+            <p>Aby zobaczyć adres serwisu i dodać go do historii przeglądania, potwierdź chęć przejścia:</p>
+
+            <button id="reveal-btn" style="font-size: 18px; background-color: #28a745; cursor:pointer; padding:10px 20px; border:none; color:white; border-radius:5px;">
+                Przejdź do narzędzia
+            </button>
+
+            <a id="real-link" href="#" target="_blank" style="display:none; font-size: 20px; color: cyan; font-weight: bold; margin-top:10px;">
+            </a>
+        </div>
+
+        <div id="rating-box" style="margin-top:20px;">
+            <p>Oceń model:</p>
+            <button class="rating-star" data-value="1">★</button>
+            <button class="rating-star" data-value="2">★</button>
+            <button class="rating-star" data-value="3">★</button>
+            <button class="rating-star" data-value="4">★</button>
+            <button class="rating-star" data-value="5">★</button>
+            <button id="submit-rating" style="margin-left:10px; cursor:pointer;">Zatwierdź</button>
+        </div>
+
+        <div style="margin-top: 30px;">
+            <button class="heart-only" style="background:none; border:none; font-size:40px; color:white; cursor:pointer;">♥</button>
+            <span style="font-size: 18px; vertical-align: super;">Dodaj do ulubionych</span>
+        </div>
+
+        <style>
+            .rating-star {
+                background: none;
+                border: none;
+                font-size: 30px;
+                color: #ccc;
+                cursor: pointer;
+            }
+
+                .rating-star.active {
+                    color: gold;
+                }
+
+            .heart-only.active {
+                color: red !important;
+            }
+        </style>
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const modelId = params.get('id');
+        let currentModelData = null;
+
+        // 1. POBIERZ DANE
+        fetch(`/api/narzedzia/${modelId}`)
+            .then(res => res.json())
+            .then(data => {
+                currentModelData = data;
+                document.getElementById('model-name').innerText = data.model_name;
+                document.getElementById('model-desc').innerText = data.description;
+                document.getElementById('real-link').href = data.url;
+                document.getElementById('real-link').innerText = data.url;
+
+                checkFavoriteStatus();
+            });
+
+        // 2. OBSŁUGA "PRZEJDŹ" (HISTORIA)
+        document.getElementById('reveal-btn').addEventListener('click', () => {
+            // Odkryj link
+            document.getElementById('reveal-btn').style.display = 'none';
+            document.getElementById('real-link').style.display = 'inline-block';
+
+            // Otwórz w nowej karcie
+            window.open(currentModelData.url, '_blank');
+
+            // Zapisz do historii (LocalStorage)
+            let history = JSON.parse(localStorage.getItem('ai_history')) || [];
+            history = history.filter(h => h.id !== currentModelData.id); // Usuń duplikat
+            history.unshift({
+                id: currentModelData.id,
+                name: currentModelData.model_name,
+                date: new Date().toLocaleString()
+            });
+            if (history.length > 20) history.pop();
+            localStorage.setItem('ai_history', JSON.stringify(history));
+        });
+
+        // 3. OCENY
+        let selectedRating = 0;
+        document.querySelectorAll('.rating-star').forEach(s => {
+            s.addEventListener('click', () => {
+                selectedRating = Number(s.dataset.value);
+                document.querySelectorAll('.rating-star').forEach(st =>
+                    st.classList.toggle('active', Number(st.dataset.value) <= selectedRating));
+            });
+        });
+        document.getElementById('submit-rating').onclick = () => {
+            if (!selectedRating) return alert('Wybierz ocenę');
+            fetch('/rate', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ post_id: modelId, rating: selectedRating })
+            }).then(r => alert('Zapisano ocenę'));
+        };
+
+        // 4. ULUBIONE
+        const heartBtn = document.querySelector('.heart-only');
+        heartBtn.onclick = () => {
+            fetch('/api/favorites/toggle', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ post_id: modelId })
+            }).then(r => r.json()).then(d => {
+                if (d.status === 'added') heartBtn.classList.add('active');
+                else heartBtn.classList.remove('active');
+            });
+        };
+
+        function checkFavoriteStatus() {
+            fetch('/api/favorites').then(r => r.json()).then(favs => {
+                if (Array.isArray(favs) && favs.some(f => f.id == modelId)) heartBtn.classList.add('active');
+            });
+        }
+    </script>
+</body>
+</html>

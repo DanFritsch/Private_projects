@@ -29,6 +29,7 @@ body {
 	width: 25%;
 	border-radius: 20pt;
 	box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+	z-index: 3;
 }
 
 /* Pola tekstowe */
@@ -83,6 +84,7 @@ label {
 	position: absolute;
 	bottom: 0;
 	box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.2);
+	z-index: 1;
 }
 
 	/* Linie (hr) w stopce */

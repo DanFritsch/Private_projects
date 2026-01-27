@@ -1,0 +1,297 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Opcje i Zarządzanie</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Proste style tylko dla zawartości paneli, nie ruszamy menu */
+        .panel-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: rgba(0,0,0,0.2);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+            .card h2 {
+                border-bottom: 2px solid #007bff;
+                padding-bottom: 10px;
+                margin-top: 0;
+            }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 5px 0;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            cursor: pointer;
+            border: none;
+            font-size: 14px;
+            background-color: #125ca7;
+        }
+
+            .btn:hover {
+                background-color: #4e9eef;
+            }
+
+        .btn-red {
+            background-color: #dc3545;
+        }
+
+            .btn-red:hover {
+                background-color: #ff6b6b;
+            }
+
+        .btn-green {
+            background-color: #28a745;
+        }
+
+            .btn-green:hover {
+                background-color: #4cc96d;
+            }
+
+        input, select {
+            padding: 8px;
+            margin: 5px 0;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: rgba(0,0,0,0.3);
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="menu" style="width:100%;height:40pt; background-color:navy">Menu<br></div>
+    <script src="generateMenu.js"></script>
+
+    <div id="content" style="width:100%; min-height:800pt; background-color:#31475D; color: white; padding: 20px;">
+        <h1 style="text-align:center;">Centrum Opcji</h1>
+
+        <div class="panel-container">
+
+            <div class="card" id="account-settings">
+                <h2>Ustawienia Konta</h2>
+                <p>Zalogowany jako: <strong id="user-role-display">...</strong></p>
+
+                <div style="margin-bottom: 15px;">
+                    <label>Zmień Email:</label>
+                    <input type="email" id="new-email" placeholder="Nowy email">
+                    <button class="btn" onclick="updateAccount('email')">Zatwierdź Email</button>
+                </div>
+
+                <div>
+                    <label>Zmień Hasło:</label>
+                    <input type="password" id="new-pass" placeholder="Nowe hasło">
+                    <button class="btn" onclick="updateAccount('pass')">Zatwierdź Hasło</button>
+                </div>
+                <hr>
+                <a href="favourites.html" class="btn">Moje Ulubione / Historia</a>
+                <a href="forms.html" class="btn btn-green">Zgłoś Nowy Serwis</a>
+                <button class="btn btn-red" onclick="logout()">Wyloguj</button>
+            </div>
+
+            <div class="card hidden" id="user-panel">
+                <h2>Awans</h2>
+                <p>Chcesz mieć większy wpływ na rozwój serwisu?</p>
+                <a href="forms.html" class="btn btn-green">Zostań Dostawcą Zawartości (Dodaj Serwis)</a>
+                <a href="forms.html" class="btn">Złóż wniosek na Moderatora</a>
+            </div>
+
+            <div class="card hidden" id="provider-panel">
+                <h2>Panel Dostawcy</h2>
+                <a href="forms.html" class="btn btn-green">+ Dodaj kolejny serwis</a>
+                <h3>Twoje Serwisy:</h3>
+                <ul id="my-services-list">
+                    <li>Ładowanie...</li>
+                </ul>
+            </div>
+
+            <div class="card hidden" id="moderator-panel">
+                <h2>Panel Moderatora</h2>
+                <h3>Serwisy oczekujące na zatwierdzenie:</h3>
+                <table id="pending-table">
+                    <thead><tr><th>Nazwa</th><th>Zgłaszający</th><th>Akcja</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <div class="card hidden" id="admin-panel">
+                <h2>Panel Administratora</h2>
+                <h3>Zarządzanie Użytkownikami</h3>
+                <table id="users-table">
+                    <thead><tr><th>Login</th><th>Email</th><th>Rola</th><th>Zmień Rolę</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Przechowujemy ID zalogowanego użytkownika
+        let currentUserId = null;
+
+        // --- INICJALIZACJA ---
+        fetch('/api/user')
+            .then(res => res.json())
+            .then(user => {
+                if (!user.loggedIn) {
+                    alert('Musisz być zalogowany, aby widzieć opcje.');
+                    window.location.href = 'loginPage.html';
+                    return;
+                }
+
+                currentUserId = user.id;
+                document.getElementById('user-role-display').innerText = `${user.username} (${user.role})`;
+
+                // POKAŻ PANELE W ZALEŻNOŚCI OD ROLI
+                if (user.role === 'Użytkownik') {
+                    document.getElementById('user-panel').classList.remove('hidden');
+                }
+                else if (user.role === 'Dostawca Zawartości') {
+                    document.getElementById('provider-panel').classList.remove('hidden');
+                    loadProviderData();
+                }
+                else if (user.role === 'Moderator') {
+                    document.getElementById('moderator-panel').classList.remove('hidden');
+                    loadModeratorData();
+                }
+                else if (user.role === 'Administrator') {
+                    document.getElementById('admin-panel').classList.remove('hidden');
+                    document.getElementById('moderator-panel').classList.remove('hidden');
+                    loadModeratorData();
+                    loadAdminData();
+                }
+            });
+
+        // --- FUNKCJE LOGIKI ---
+
+        function updateAccount(type) {
+            let body = {};
+            if (type === 'email') body.newEmail = document.getElementById('new-email').value;
+            if (type === 'pass') body.newPassword = document.getElementById('new-pass').value;
+
+            fetch('/api/user/update', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body)
+            }).then(r => r.json()).then(res => alert(res.message));
+        }
+
+        function logout() {
+            fetch('/logout', { method: 'POST' }).then(() => window.location.href = 'index.html');
+        }
+
+        // --- DANE DOSTAWCY ---
+        function loadProviderData() {
+            fetch('/api/provider/myServices').then(r => r.json()).then(data => {
+                const list = document.getElementById('my-services-list');
+                list.innerHTML = '';
+                if (data.length === 0) list.innerHTML = '<li>Brak serwisów.</li>';
+                data.forEach(item => {
+                    list.innerHTML += `<li>${item.model_name} (Status: ${item.status_id == 1 ? 'Widoczny' : 'Oczekujący'})</li>`;
+                });
+            });
+        }
+
+        // --- DANE MODERATORA ---
+        function loadModeratorData() {
+            fetch('/api/moderator/pending').then(r => r.json()).then(data => {
+                const tbody = document.querySelector('#pending-table tbody');
+                tbody.innerHTML = '';
+                if (data.length === 0) tbody.innerHTML = '<tr><td colspan="3">Brak oczekujących.</td></tr>';
+                data.forEach(item => {
+                    tbody.innerHTML += `
+                                <tr>
+                                    <td><a href="modelView.html?id=${item.id}" target="_blank" style="color:cyan">${item.model_name}</a></td>
+                                    <td>${item.username}</td>
+                                    <td>
+                                        <button class="btn btn-green" onclick="modDecision(${item.id}, 'approve')">✔</button>
+                                        <button class="btn btn-red" onclick="modDecision(${item.id}, 'reject')">✖</button>
+                                    </td>
+                                </tr>
+                            `;
+                });
+            });
+        }
+
+        function modDecision(id, decision) {
+            if (!confirm('Czy na pewno?')) return;
+            fetch('/api/moderator/decision', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ model_id: id, decision })
+            }).then(() => loadModeratorData());
+        }
+
+        // --- DANE ADMINA ---
+        function loadAdminData() {
+            fetch('/api/admin/users').then(r => r.json()).then(data => {
+                const tbody = document.querySelector('#users-table tbody');
+                tbody.innerHTML = '';
+                data.forEach(u => {
+                    // Generowanie wiersza
+                    let actionHtml = '';
+
+                    // Jeżeli to Ty (zalogowany admin), nie pokazuj selecta
+                    if (u.id === currentUserId) {
+                        actionHtml = '<span style="color:gray; font-style:italic;">Ty</span>';
+                    } else {
+                        actionHtml = `
+                                    <select onchange="changeRole(${u.id}, this.value)">
+                                        <option disabled selected>Zmień</option>
+                                        <option value="1">Użytkownik</option>
+                                        <option value="2">Dostawca</option>
+                                        <option value="3">Moderator</option>
+                                        <option value="4">Admin</option>
+                                    </select>
+                                `;
+                    }
+
+                    tbody.innerHTML += `
+                                <tr>
+                                    <td>${u.username}</td>
+                                    <td>${u.email}</td>
+                                    <td>${u.role}</td>
+                                       <td>${actionHtml}</td>
+                                </tr>
+                            `;
+                });
+            });
+        }
+
+        function changeRole(userId, newRoleId) {
+            if (!confirm("Czy na pewno zmienić rolę tego użytkownika?")) return;
+            fetch('/api/admin/change-role', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ target_user_id: userId, new_role_id: newRoleId })
+            }).then(r => r.json()).then(res => {
+                alert(res.message);
+                loadAdminData();
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,8 +1,7 @@
 #include "PrzenikanieCpp.h"
 #include "pch.h"
-#include <windows.h>
-
 #include <cstdint>
+#include <cmath>
 
 extern "C" __declspec(dllexport)
 void SetPixelsCpp(
@@ -30,7 +29,8 @@ void SetPixelsCpp(
 
             float blended = rf * inv + tf * r;
 
-            int iv = (int)blended;
+            int iv = (int)lrintf(blended);
+
             if (iv < 0) iv = 0;
             if (iv > 255) iv = 255;
 
@@ -42,3 +42,4 @@ void SetPixelsCpp(
         offset += 4;
     }
 }
+

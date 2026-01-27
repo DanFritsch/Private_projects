@@ -1,20 +1,18 @@
-let i = 0;
-
 async function loadData() {
-    const res = await fetch("/getData");
+    const res = await fetch("/getRankingData");
     const data = await res.json();
 
-    document.getElementById("output").textContent =
-        JSON.stringify(data, null, 2);
+    for (let i = 0; i < data.length; i++) {
+        let row = data[i];
+        let name = row["name"];
+        let rating_avg = row["rating_avg"];
+        let rating_count = row["rating_count"];
 
-    document.getElementById("outputBlock1").textContent =
-        data[i].numer;
-
-    document.getElementById("outputBlock2").textContent =
-        data[i].nazwa;
-
-    document.getElementById("outputBlock3").textContent =
-        data[i].data;
-
-    i = (i + 1) % data.length;
+        document.getElementById("ranking").innerHTML +=
+            "<tr>\
+            <td>" + name + "</td> <td>" + rating_avg + "</td> <td>" + rating_count + "</td>\
+        </tr>";
+    }
 }
+
+loadData();

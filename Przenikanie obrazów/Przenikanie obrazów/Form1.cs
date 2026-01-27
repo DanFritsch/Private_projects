@@ -82,18 +82,20 @@ namespace Przenikanie_obrazów
 
         private void SaveButton_Click(object sender, EventArgs e)
         {
-            using (var dialog = new FolderBrowserDialog())
+            using (var dialog = new SaveFileDialog())
             {
-                dialog.Description = "Choose a folder to save the file";
+                dialog.Title = "Zapisz obraz";
+                dialog.Filter = "Bitmap (*.bmp)|*.bmp";
+                dialog.DefaultExt = "bmp";
+                dialog.FileName = "result";
 
                 if (dialog.ShowDialog() == DialogResult.OK)
                 {
-                    string folder = dialog.SelectedPath;
-                    string outputPath = Path.Combine(folder, "result.png");
-                    editor.Save(outputPath);
+                    editor.Save(dialog.FileName);
                 }
             }
         }
+
 
         private void OpacitySlider_Scroll(object sender, EventArgs e)
         {

@@ -3,14 +3,28 @@
 <head>
     <title>MyAiHelp</title>
     <link rel="stylesheet" href="style.css">
-
-
 </head>
 <body>
 
 <div id="menu" style="width:100%;height:40pt; background-color:navy">Menu<br></div>
-<div id="content" style="width:100%;height:500pt; background-color:#31475D">Zawartość</div>
+<div id="content" style="width:100%;height:500pt; background-color:#31475D">
+    <img class="logo" src="logo.png"/>
+    <h1>Ranking 10 Najlepszych Serwisów AI</h1>
+    <h6>według użytkowników</h6>
+    <table id="ranking">
+        <tr id="contents_header">
+            <th>Nazwa serwisu</th>
+            <th>Ocena</th>
+            <th>Liczba ocen</th>
+        </tr>
+    </table>
+</div>
+
 <script src="generateMenu.js">
 </script>
+
+<script src="fetch.js">
+</script>
+
 </body>
 </html>

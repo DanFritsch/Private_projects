@@ -1,38 +1,44 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta charset="UTF-8">
     <title>MyAiHelp</title>
     <link rel="stylesheet" href="style.css">
-    <meta charset="UTF-8">
 </head>
 <body>
 
-    <div id="menu" style="width:100%;height:40pt; background-color:navy">Menu<br></div>
+    <div id="menu" style="width:100%;height:40pt; background-color:navy"></div>
     <script src="generateMenu.js"></script>
 
     <div id="content" style="width:100%;height:auto; min-height:500pt; background-color:#31475D; padding-bottom: 20px;">
 
-        <form id="searchForm">
+        <form id="searchForm" method="get">
             <fieldset>
                 <legend>Typ Danych Wejściowych</legend>
-                <input type="checkbox" id="input-type-text" name="inputText" value="Tekst">
+                <input type="checkbox" id="input-type-text" name="inputText" value="Text">
                 <label for="input-type-text"> Tekst</label><br>
-                <input type="checkbox" id="input-type-image" name="inputImage" value="Obraz">
+                <input type="checkbox" id="input-type-image" name="inputImage" value="Image">
                 <label for="input-type-image"> Obraz</label><br>
-                <input type="checkbox" id="input-type-audio" name="inputAudio" value="Dźwięk">
-                <label for="input-type-audio"> Dźwięk</label><br> <input type="checkbox" id="input-type-other" name="inputOther" value="Inny">
-                <label for="input-type-other"> Inny</label><br>
+                <input type="checkbox" id="input-type-audio" name="inputAudio" value="Audio">
+                <label for="input-type-audio"> Dźwięk</label><br>
+                <input type="checkbox" id="input-type-video" name="inputVideo" value="Video">
+                <label for="input-type-video"> Wideo</label><br>
+                <input type="checkbox" id="input-type-file" name="inputFile" value="File">
+                <label for="input-type-file"> Plik</label><br>
             </fieldset>
 
             <fieldset>
                 <legend>Typ Danych Wyjściowych</legend>
-                <input type="checkbox" id="output-type-text" name="outputText" value="Tekst">
+                <input type="checkbox" id="output-type-text" name="outputText" value="Text">
                 <label for="output-type-text"> Tekst</label><br>
-                <input type="checkbox" id="output-type-image" name="outputImage" value="Obraz">
+                <input type="checkbox" id="output-type-image" name="outputImage" value="Image">
                 <label for="output-type-image"> Obraz</label><br>
-                <input type="checkbox" id="output-type-audio" name="outputAudio" value="Dźwięk">
-                <label for="output-type-audio"> Dźwięk</label><br> <input type="checkbox" id="output-type-other" name="outputOther" value="Inny">
-                <label for="output-type-other"> Inny</label><br>
+                <input type="checkbox" id="output-type-audio" name="outputAudio" value="Audio">
+                <label for="output-type-audio"> Dźwięk</label><br>
+                <input type="checkbox" id="output-type-video" name="outputVideo" value="Video">
+                <label for="output-type-video"> Wideo</label><br>
+                <input type="checkbox" id="output-type-file" name="outputFile" value="File">
+                <label for="output-type-file"> Plik</label><br>
             </fieldset>
 
             <fieldset>
@@ -44,7 +50,7 @@
                 <input id="maxPrice" type="number" name="maxPrice">zł<br>
             </fieldset>
 
-            <script src="extendCryteria.js"></script>
+            <div id="dynamicOptionsArea"></div>
 
             <br>
             <input type="submit" value="Szukaj">
@@ -68,39 +74,65 @@
 
     </div>
 
+    <script src="extendCryteria.js"></script>
+
     <script>
-        fetch('/api/narzedzia')
-            .then(response => {
-                if (!response.ok) throw new Error('Blad sieci');
-                return response.json();
-            })
-            .then(data => {
-                const tableBody = document.getElementById('resultsTable');
-                tableBody.innerHTML = '';
+        const tableBody = document.getElementById('resultsTable');
+        const form = document.getElementById('searchForm')
 
-                if (data.length === 0) {
-                    tableBody.innerHTML = '<tr><td colspan="4" style="text-align:center;">Brak danych w bazie.</td></tr>';
-                    return;
-                }
+        function renderTable(data) {
+            tableBody.innerHTML = '';
 
-                data.forEach(item => {
-                    const row = document.createElement('tr');
+            if (data.length === 0) {
+                tableBody.innerHTML =
+                    '<tr><td colspan="4" style="text-align:center;">Brak danych w bazie.</td></tr>';
+                return;
+            }
 
-                    row.innerHTML = `
-                                <td style="font-weight:bold;">${item.model_name}</td>
-                                <td>${item.input_types || 'Brak danych'}</td>
-                                <td>${item.output_types || 'Brak danych'}</td>
-                                <td>${item.price ? item.price + ' zł' : 'Darmowe / Brak ceny'}</td>
-                            `;
+            data.forEach(item => {
+                const row = document.createElement('tr');
 
-                    tableBody.appendChild(row);
+                row.innerHTML = `
+            <td style="font-weight:bold;">${item.model_name}</td>
+            <td>${item.input_types || 'Brak danych'}</td>
+            <td>${item.output_types || 'Brak danych'}</td>
+            <td>${item.price ? item.price + ' zł' : 'Darmowe / Brak ceny'}</td>
+        `;
+
+                // KURSOR + KLIK
+                row.style.cursor = 'pointer';
+                row.addEventListener('click', () => {
+                    window.location.href = `modelView.html?id=${item.id}`;
                 });
-            })
-            .catch(error => {
-                console.error('Blad:', error);
-                document.getElementById('resultsTable').innerHTML =
-                    '<tr><td colspan="4" style="color:red; text-align:center;">Blad polaczenia z serwerem (node app.js).</td></tr>';
+
+                tableBody.appendChild(row);
             });
+        }
+
+
+        async function fetchData(query = '') {
+            tableBody.innerHTML = '<tr><td colspan="4" style="text-align:center;">Ładowanie</td></tr>';
+
+            try {
+                const response = await fetch("/api/narzedzia" + query)
+                if (!response.ok) throw new Error('Błąd sieci');
+
+                const data = await response.json();
+                renderTable(data);
+            } catch (err) {
+                console.error(err);
+                tableBody.innerHTML = '<tr><td colspan="4" style="color:red; text-align:center;">Blad polaczenia z serwerem.</td></tr>';
+            }
+        }
+
+        fetchData();
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const params = new URLSearchParams(new FormData(form));
+            fetchData('?' + params.toString());
+        });
     </script>
 
 </body>

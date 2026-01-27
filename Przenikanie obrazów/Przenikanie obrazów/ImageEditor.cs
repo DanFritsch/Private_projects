@@ -117,8 +117,6 @@ namespace Przenikanie_obrazów
             top.UnlockBits(topData);
             result.UnlockBits(resData);
 
-            result.Save("debug_result.png", ImageFormat.Png);
-
             return sw.ElapsedMilliseconds;
         }
 
